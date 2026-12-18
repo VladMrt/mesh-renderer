@@ -3,6 +3,7 @@
 #include <cstdint>
 
 int main() {
+    //awudauwbfwiabf
     const int W = 800, H = 600;
     std::vector<uint32_t> fb(W * H);
     mfb_window* win = mfb_open_ex("Renderer", W, H, 0);
