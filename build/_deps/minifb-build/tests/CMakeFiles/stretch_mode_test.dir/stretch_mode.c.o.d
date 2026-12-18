@@ -1,10 +1,10 @@
 _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/stretch_mode.c.o: \
- /home/vlad/test\ cpp/build/_deps/minifb-src/tests/stretch_mode.c \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/tests/stretch_mode.c \
  /usr/include/stdc-predef.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_internal.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_types.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_enums.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_internal.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_types.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_enums.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -22,12 +22,12 @@ _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/stretch_mode.c.o: \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdbool.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_keylist.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_macros.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/WindowData.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_keylist.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_macros.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/WindowData.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_stretch.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_cpu_x86.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_cpu_x86.h \
  /usr/include/stdio.h /usr/lib/gcc/x86_64-linux-gnu/15/include/stdarg.h \
  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \

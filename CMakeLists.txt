@@ -10,5 +10,5 @@ set(MINIFB_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
 
 FetchContent_MakeAvailable(minifb)
 
-add_executable(renderer main.cpp)
-target_link_libraries(renderer minifb)
+add_executable(mesh-renderer main.cpp)
+target_link_libraries(mesh-renderer minifb)

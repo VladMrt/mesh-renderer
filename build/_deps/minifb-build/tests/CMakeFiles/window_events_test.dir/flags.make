@@ -4,7 +4,7 @@
 # compile C with /usr/bin/cc
 C_DEFINES = 
 
-C_INCLUDES = -I"/home/vlad/test cpp/build/_deps/minifb-src/include" -I"/home/vlad/test cpp/build/_deps/minifb-build/generated"
+C_INCLUDES = -I/home/vlad/mesh-renderer/build/_deps/minifb-src/include -I/home/vlad/mesh-renderer/build/_deps/minifb-build/generated
 
 C_FLAGS = -std=c11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O2
 

@@ -3,11 +3,11 @@
 
 cmake_minimum_required(VERSION ${CMAKE_VERSION}) # this file comes with cmake
 
-if(EXISTS "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitclone-lastrun.txt" AND EXISTS "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitinfo.txt" AND
-  "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitclone-lastrun.txt" IS_NEWER_THAN "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitinfo.txt")
+if(EXISTS "/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitclone-lastrun.txt" AND EXISTS "/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitinfo.txt" AND
+  "/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitclone-lastrun.txt" IS_NEWER_THAN "/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitinfo.txt")
   message(VERBOSE
     "Avoiding repeated git clone, stamp file is up to date: "
-    "'/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitclone-lastrun.txt'"
+    "'/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitclone-lastrun.txt'"
   )
   return()
 endif()
@@ -22,12 +22,12 @@ else()
 endif()
 
 execute_process(
-  COMMAND ${CMAKE_COMMAND} -E rm -rf "/home/vlad/test cpp/build/_deps/minifb-src"
+  COMMAND ${CMAKE_COMMAND} -E rm -rf "/home/vlad/mesh-renderer/build/_deps/minifb-src"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
 if(error_code)
-  message(FATAL_ERROR "Failed to remove directory: '/home/vlad/test cpp/build/_deps/minifb-src'")
+  message(FATAL_ERROR "Failed to remove directory: '/home/vlad/mesh-renderer/build/_deps/minifb-src'")
 endif()
 
 # try the clone 3 times in case there is an odd git clone issue
@@ -37,7 +37,7 @@ while(error_code AND number_of_tries LESS 3)
   execute_process(
     COMMAND "/usr/bin/git"
             clone --no-checkout --config "advice.detachedHead=false" "https://github.com/emoon/minifb.git" "minifb-src"
-    WORKING_DIRECTORY "/home/vlad/test cpp/build/_deps"
+    WORKING_DIRECTORY "/home/vlad/mesh-renderer/build/_deps"
     RESULT_VARIABLE error_code
     ${maybe_show_command}
   )
@@ -53,7 +53,7 @@ endif()
 execute_process(
   COMMAND "/usr/bin/git"
           checkout "master" --
-  WORKING_DIRECTORY "/home/vlad/test cpp/build/_deps/minifb-src"
+  WORKING_DIRECTORY "/home/vlad/mesh-renderer/build/_deps/minifb-src"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
@@ -66,22 +66,22 @@ if(init_submodules)
   execute_process(
     COMMAND "/usr/bin/git" 
             submodule update --recursive --init 
-    WORKING_DIRECTORY "/home/vlad/test cpp/build/_deps/minifb-src"
+    WORKING_DIRECTORY "/home/vlad/mesh-renderer/build/_deps/minifb-src"
     RESULT_VARIABLE error_code
     ${maybe_show_command}
   )
 endif()
 if(error_code)
-  message(FATAL_ERROR "Failed to update submodules in: '/home/vlad/test cpp/build/_deps/minifb-src'")
+  message(FATAL_ERROR "Failed to update submodules in: '/home/vlad/mesh-renderer/build/_deps/minifb-src'")
 endif()
 
 # Complete success, update the script-last-run stamp file:
 #
 execute_process(
-  COMMAND ${CMAKE_COMMAND} -E copy "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitinfo.txt" "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitclone-lastrun.txt"
+  COMMAND ${CMAKE_COMMAND} -E copy "/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitinfo.txt" "/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitclone-lastrun.txt"
   RESULT_VARIABLE error_code
   ${maybe_show_command}
 )
 if(error_code)
-  message(FATAL_ERROR "Failed to copy script-last-run stamp file: '/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitclone-lastrun.txt'")
+  message(FATAL_ERROR "Failed to copy script-last-run stamp file: '/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitclone-lastrun.txt'")
 endif()

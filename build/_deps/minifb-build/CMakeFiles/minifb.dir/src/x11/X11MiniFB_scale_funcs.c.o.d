@@ -1,7 +1,7 @@
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o: \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/x11/X11MiniFB_scale_funcs.c \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB_scale_funcs.c \
  /usr/include/stdc-predef.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/x11/X11MiniFB_scale_funcs.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB_scale_funcs.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdbool.h \
  /usr/include/X11/Xlib.h /usr/include/x86_64-linux-gnu/sys/types.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -21,20 +21,20 @@ _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o: \
  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h /usr/include/X11/X.h \
  /usr/include/X11/Xfuncproto.h /usr/include/X11/Xosdefs.h \
  /usr/include/X11/Xatom.h /usr/include/X11/Xresource.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_types.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_enums.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_types.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_enums.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
  /usr/include/x86_64-linux-gnu/bits/wchar.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_keylist.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_macros.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_internal.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/WindowData.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_stretch.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_cpu_x86.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_keylist.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_macros.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_internal.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/WindowData.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_cpu_x86.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/limits.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/syslimits.h \
  /usr/include/limits.h /usr/include/math.h \

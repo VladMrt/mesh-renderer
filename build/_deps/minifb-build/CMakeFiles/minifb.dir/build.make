@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/home/vlad/test cpp"
+CMAKE_SOURCE_DIR = /home/vlad/mesh-renderer
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/home/vlad/test cpp/build"
+CMAKE_BINARY_DIR = /home/vlad/mesh-renderer/build
 
 # Include any dependencies generated for this target.
 include _deps/minifb-build/CMakeFiles/minifb.dir/depend.make
@@ -75,240 +75,240 @@ _deps/minifb-build/CMakeFiles/minifb.dir/codegen:
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.o: _deps/minifb-src/src/MiniFB_common.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_common.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_common.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_common.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_common.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_common.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_common.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/MiniFB_common.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_common.c" > CMakeFiles/minifb.dir/src/MiniFB_common.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_common.c > CMakeFiles/minifb.dir/src/MiniFB_common.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/MiniFB_common.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_common.c" -o CMakeFiles/minifb.dir/src/MiniFB_common.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_common.c -o CMakeFiles/minifb.dir/src/MiniFB_common.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o: _deps/minifb-src/src/MiniFB_cpp.cpp
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o -MF CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o.d -o CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_cpp.cpp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o -MF CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o.d -o CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_cpp.cpp
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_cpp.cpp" > CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_cpp.cpp > CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_cpp.cpp" -o CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_cpp.cpp -o CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.o: _deps/minifb-src/src/MiniFB_cpu_x86.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_cpu_x86.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_cpu_x86.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_cpu_x86.c" > CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_cpu_x86.c > CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_cpu_x86.c" -o CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_cpu_x86.c -o CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.o: _deps/minifb-src/src/MiniFB_internal.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_internal.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_internal.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_internal.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_internal.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_internal.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_internal.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/MiniFB_internal.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_internal.c" > CMakeFiles/minifb.dir/src/MiniFB_internal.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_internal.c > CMakeFiles/minifb.dir/src/MiniFB_internal.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/MiniFB_internal.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_internal.c" -o CMakeFiles/minifb.dir/src/MiniFB_internal.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_internal.c -o CMakeFiles/minifb.dir/src/MiniFB_internal.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o: _deps/minifb-src/src/MiniFB_stretch.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_stretch.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/MiniFB_stretch.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_stretch.c" > CMakeFiles/minifb.dir/src/MiniFB_stretch.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch.c > CMakeFiles/minifb.dir/src/MiniFB_stretch.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/MiniFB_stretch.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_stretch.c" -o CMakeFiles/minifb.dir/src/MiniFB_stretch.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch.c -o CMakeFiles/minifb.dir/src/MiniFB_stretch.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.o: _deps/minifb-src/src/MiniFB_stretch_avx2.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_6) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v3 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_stretch_avx2.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v3 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch_avx2.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v3 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_stretch_avx2.c" > CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v3 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch_avx2.c > CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v3 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_stretch_avx2.c" -o CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v3 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch_avx2.c -o CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.o: _deps/minifb-src/src/MiniFB_stretch_neon.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_7) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_stretch_neon.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch_neon.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_stretch_neon.c" > CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch_neon.c > CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_stretch_neon.c" -o CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch_neon.c -o CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.o: _deps/minifb-src/src/MiniFB_stretch_sse2.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_8) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_stretch_sse2.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch_sse2.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_stretch_sse2.c" > CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch_sse2.c > CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_stretch_sse2.c" -o CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch_sse2.c -o CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.o: _deps/minifb-src/src/MiniFB_timer.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_9) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_timer.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_timer.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_timer.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_timer.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_timer.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_timer.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/MiniFB_timer.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_timer.c" > CMakeFiles/minifb.dir/src/MiniFB_timer.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_timer.c > CMakeFiles/minifb.dir/src/MiniFB_timer.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/MiniFB_timer.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_timer.c" -o CMakeFiles/minifb.dir/src/MiniFB_timer.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_timer.c -o CMakeFiles/minifb.dir/src/MiniFB_timer.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.o: _deps/minifb-src/src/MiniFB_utf8.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_10) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_utf8.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_utf8.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_utf8.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_utf8.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_utf8.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_utf8.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/MiniFB_utf8.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_utf8.c" > CMakeFiles/minifb.dir/src/MiniFB_utf8.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_utf8.c > CMakeFiles/minifb.dir/src/MiniFB_utf8.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/MiniFB_utf8.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_utf8.c" -o CMakeFiles/minifb.dir/src/MiniFB_utf8.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_utf8.c -o CMakeFiles/minifb.dir/src/MiniFB_utf8.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.o: _deps/minifb-src/src/gl/MiniFB_GL.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_11) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.o -MF CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.o.d -o CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/gl/MiniFB_GL.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.o -MF CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.o.d -o CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/gl/MiniFB_GL.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/gl/MiniFB_GL.c" > CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/gl/MiniFB_GL.c > CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/gl/MiniFB_GL.c" -o CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/gl/MiniFB_GL.c -o CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.o: _deps/minifb-src/src/x11/X11MiniFB.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_12) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.o -MF CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.o.d -o CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/x11/X11MiniFB.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.o -MF CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.o.d -o CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/x11/X11MiniFB.c" > CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB.c > CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/x11/X11MiniFB.c" -o CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB.c -o CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o: _deps/minifb-src/src/x11/X11MiniFB_scale_funcs.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_13) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o -MF CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o.d -o CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/x11/X11MiniFB_scale_funcs.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o -MF CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o.d -o CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB_scale_funcs.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/x11/X11MiniFB_scale_funcs.c" > CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB_scale_funcs.c > CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/x11/X11MiniFB_scale_funcs.c" -o CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB_scale_funcs.c -o CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.o: _deps/minifb-src/src/x11/X11MiniFB_text.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_14) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.o -MF CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.o.d -o CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/x11/X11MiniFB_text.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.o -MF CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.o.d -o CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB_text.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/x11/X11MiniFB_text.c" > CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB_text.c > CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/x11/X11MiniFB_text.c" -o CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB_text.c -o CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.o: _deps/minifb-src/src/MiniFB_linux.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_15) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_linux.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_linux.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_linux.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_linux.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_linux.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_linux.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/MiniFB_linux.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_linux.c" > CMakeFiles/minifb.dir/src/MiniFB_linux.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_linux.c > CMakeFiles/minifb.dir/src/MiniFB_linux.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/MiniFB_linux.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_linux.c" -o CMakeFiles/minifb.dir/src/MiniFB_linux.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_linux.c -o CMakeFiles/minifb.dir/src/MiniFB_linux.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.o: _deps/minifb-src/src/MiniFB_evdev_keys.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_16) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_evdev_keys.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.o -MF CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.o.d -o CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_evdev_keys.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_evdev_keys.c" > CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_evdev_keys.c > CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S "/home/vlad/test cpp/build/_deps/minifb-src/src/MiniFB_evdev_keys.c" -o CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -march=x86-64-v2 -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_evdev_keys.c -o CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.s
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o: _deps/minifb-src/src/x11/X11MiniFB_text_xim.c
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o: _deps/minifb-build/CMakeFiles/minifb.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_17) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o -MF CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o.d -o CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/src/x11/X11MiniFB_text_xim.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o -MF CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o.d -o CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB_text_xim.c
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/home/vlad/test cpp/build/_deps/minifb-src/src/x11/X11MiniFB_text_xim.c" > CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB_text_xim.c > CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.i
 
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/home/vlad/test cpp/build/_deps/minifb-src/src/x11/X11MiniFB_text_xim.c" -o CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB_text_xim.c -o CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.s
 
 # Object files for target minifb
 minifb_OBJECTS = \
@@ -352,19 +352,19 @@ _deps/minifb-build/libminifb.a: _deps/minifb-build/CMakeFiles/minifb.dir/src/Min
 _deps/minifb-build/libminifb.a: _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o
 _deps/minifb-build/libminifb.a: _deps/minifb-build/CMakeFiles/minifb.dir/build.make
 _deps/minifb-build/libminifb.a: _deps/minifb-build/CMakeFiles/minifb.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_18) "Linking CXX static library libminifb.a"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && $(CMAKE_COMMAND) -P CMakeFiles/minifb.dir/cmake_clean_target.cmake
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/minifb.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Linking CXX static library libminifb.a"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && $(CMAKE_COMMAND) -P CMakeFiles/minifb.dir/cmake_clean_target.cmake
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/minifb.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 _deps/minifb-build/CMakeFiles/minifb.dir/build: _deps/minifb-build/libminifb.a
 .PHONY : _deps/minifb-build/CMakeFiles/minifb.dir/build
 
 _deps/minifb-build/CMakeFiles/minifb.dir/clean:
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && $(CMAKE_COMMAND) -P CMakeFiles/minifb.dir/cmake_clean.cmake
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && $(CMAKE_COMMAND) -P CMakeFiles/minifb.dir/cmake_clean.cmake
 .PHONY : _deps/minifb-build/CMakeFiles/minifb.dir/clean
 
 _deps/minifb-build/CMakeFiles/minifb.dir/depend:
-	cd "/home/vlad/test cpp/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/home/vlad/test cpp" "/home/vlad/test cpp/build/_deps/minifb-src" "/home/vlad/test cpp/build" "/home/vlad/test cpp/build/_deps/minifb-build" "/home/vlad/test cpp/build/_deps/minifb-build/CMakeFiles/minifb.dir/DependInfo.cmake" "--color=$(COLOR)" minifb
+	cd /home/vlad/mesh-renderer/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/vlad/mesh-renderer /home/vlad/mesh-renderer/build/_deps/minifb-src /home/vlad/mesh-renderer/build /home/vlad/mesh-renderer/build/_deps/minifb-build /home/vlad/mesh-renderer/build/_deps/minifb-build/CMakeFiles/minifb.dir/DependInfo.cmake "--color=$(COLOR)" minifb
 .PHONY : _deps/minifb-build/CMakeFiles/minifb.dir/depend
 

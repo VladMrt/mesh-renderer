@@ -379,7 +379,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is GNU, found in:
-        /home/vlad/test cpp/build/CMakeFiles/4.2.3/CompilerIdCXX/a.out
+        /home/vlad/mesh-renderer/build/CMakeFiles/4.2.3/CompilerIdCXX/a.out
       
   -
     kind: "find-v1"
@@ -1823,7 +1823,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
       
       The C compiler identification is GNU, found in:
-        /home/vlad/test cpp/build/CMakeFiles/4.2.3/CompilerIdC/a.out
+        /home/vlad/mesh-renderer/build/CMakeFiles/4.2.3/CompilerIdC/a.out
       
   -
     kind: "find-v1"
@@ -2086,8 +2086,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-3hYPrS"
-      binary: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-3hYPrS"
+      source: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-8tp2jM"
+      binary: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-8tp2jM"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -2097,13 +2097,13 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-3hYPrS'
+        Change Dir: '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-8tp2jM'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_92f3c/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_92f3c.dir/build.make CMakeFiles/cmTC_92f3c.dir/build
-        gmake[1]: Entering directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-3hYPrS'
-        Building CXX object CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -v -o CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_99c8d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_99c8d.dir/build.make CMakeFiles/cmTC_99c8d.dir/build
+        gmake[1]: Entering directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-8tp2jM'
+        Building CXX object CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -2113,8 +2113,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_92f3c.dir/'
-         /usr/libexec/gcc/x86_64-linux-gnu/15/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_92f3c.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all -Wbidi-chars=any -o /tmp/ccuCUi3O.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_99c8d.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/15/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_99c8d.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all -Wbidi-chars=any -o /tmp/cch1kcaj.s
         GNU C++17 (Ubuntu 15.2.0-16ubuntu1) version 15.2.0 (x86_64-linux-gnu)
         	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
         
@@ -2135,14 +2135,14 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: b661a74662ad7cf413c4193391ab5290
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_92f3c.dir/'
-         /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccuCUi3O.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_99c8d.dir/'
+         /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o /tmp/cch1kcaj.s
         GNU assembler version 2.46 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.46
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_92f3c
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_92f3c.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_99c8d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_99c8d.dir/link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper
@@ -2155,14 +2155,14 @@ events:
         gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) 
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_92f3c' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_92f3c.'
-         /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccAhKGuu.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_92f3c /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_99c8d' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_99c8d.'
+         /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cchR1jzs.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_99c8d /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
         collect2 version 15.2.0
-        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccAhKGuu.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_92f3c /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cchR1jzs.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_99c8d /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
         GNU ld (GNU Binutils for Ubuntu) 2.46
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_92f3c' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_92f3c.'
-        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_92f3c
-        gmake[1]: Leaving directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-3hYPrS'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_99c8d' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_99c8d.'
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_99c8d
+        gmake[1]: Leaving directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-8tp2jM'
         
       exitCode: 0
   -
@@ -2203,13 +2203,13 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-3hYPrS']
+        ignore line: [Change Dir: '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-8tp2jM']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_92f3c/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_92f3c.dir/build.make CMakeFiles/cmTC_92f3c.dir/build]
-        ignore line: [gmake[1]: Entering directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-3hYPrS']
-        ignore line: [Building CXX object CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_99c8d/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_99c8d.dir/build.make CMakeFiles/cmTC_99c8d.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-8tp2jM']
+        ignore line: [Building CXX object CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
@@ -2219,8 +2219,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_92f3c.dir/']
-        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_92f3c.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all -Wbidi-chars=any -o /tmp/ccuCUi3O.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_99c8d.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_99c8d.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all -Wbidi-chars=any -o /tmp/cch1kcaj.s]
         ignore line: [GNU C++17 (Ubuntu 15.2.0-16ubuntu1) version 15.2.0 (x86_64-linux-gnu)]
         ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
         ignore line: []
@@ -2241,14 +2241,14 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: b661a74662ad7cf413c4193391ab5290]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_92f3c.dir/']
-        ignore line: [ /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccuCUi3O.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_99c8d.dir/']
+        ignore line: [ /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o /tmp/cch1kcaj.s]
         ignore line: [GNU assembler version 2.46 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.46]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_92f3c]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_92f3c.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_99c8d]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_99c8d.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper]
@@ -2261,13 +2261,13 @@ events:
         ignore line: [gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) ]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_92f3c' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_92f3c.']
-        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccAhKGuu.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_92f3c /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_99c8d' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_99c8d.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cchR1jzs.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_99c8d /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
           arg [/usr/libexec/gcc/x86_64-linux-gnu/15/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccAhKGuu.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cchR1jzs.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -2285,7 +2285,7 @@ events:
           arg [-znow] ==> ignore
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_92f3c] ==> ignore
+          arg [cmTC_99c8d] ==> ignore
           arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o]
@@ -2300,7 +2300,7 @@ events:
           arg [-L/lib] ==> dir [/lib]
           arg [-L/usr/lib] ==> dir [/usr/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -2311,7 +2311,7 @@ events:
           arg [/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
         ignore line: [collect2 version 15.2.0]
-        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccAhKGuu.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_92f3c /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_92f3c.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cchR1jzs.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_99c8d /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_99c8d.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
         linker tool for 'CXX': /usr/bin/ld
         collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
         collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
@@ -2351,8 +2351,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-lwcMxH"
-      binary: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-lwcMxH"
+      source: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-JlVlUb"
+      binary: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-JlVlUb"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -2361,13 +2361,13 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-lwcMxH'
+        Change Dir: '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-JlVlUb'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_45e12/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_45e12.dir/build.make CMakeFiles/cmTC_45e12.dir/build
-        gmake[1]: Entering directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-lwcMxH'
-        Building C object CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o
-        /usr/bin/cc   -v -o CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_20d95/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_20d95.dir/build.make CMakeFiles/cmTC_20d95.dir/build
+        gmake[1]: Entering directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-JlVlUb'
+        Building C object CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -2377,8 +2377,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_45e12.dir/'
-         /usr/libexec/gcc/x86_64-linux-gnu/15/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_45e12.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all -Wbidi-chars=any -o /tmp/ccnatldB.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_20d95.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/15/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_20d95.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all -Wbidi-chars=any -o /tmp/cc1WNv7a.s
         GNU C23 (Ubuntu 15.2.0-16ubuntu1) version 15.2.0 (x86_64-linux-gnu)
         	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
         
@@ -2395,14 +2395,14 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: edd70396dcc669433a92073f97309866
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_45e12.dir/'
-         /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o /tmp/ccnatldB.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_20d95.dir/'
+         /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o /tmp/cc1WNv7a.s
         GNU assembler version 2.46 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.46
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.'
-        Linking C executable cmTC_45e12
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_45e12.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_20d95
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_20d95.dir/link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper
@@ -2415,14 +2415,14 @@ events:
         gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) 
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_45e12' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_45e12.'
-         /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cciEoSTr.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_45e12 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_20d95' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_20d95.'
+         /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cceArMs4.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_20d95 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
         collect2 version 15.2.0
-        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cciEoSTr.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_45e12 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cceArMs4.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_20d95 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
         GNU ld (GNU Binutils for Ubuntu) 2.46
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_45e12' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_45e12.'
-        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o -o cmTC_45e12
-        gmake[1]: Leaving directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-lwcMxH'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_20d95' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_20d95.'
+        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o -o cmTC_20d95
+        gmake[1]: Leaving directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-JlVlUb'
         
       exitCode: 0
   -
@@ -2457,13 +2457,13 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-lwcMxH']
+        ignore line: [Change Dir: '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-JlVlUb']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_45e12/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_45e12.dir/build.make CMakeFiles/cmTC_45e12.dir/build]
-        ignore line: [gmake[1]: Entering directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-lwcMxH']
-        ignore line: [Building C object CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_20d95/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_20d95.dir/build.make CMakeFiles/cmTC_20d95.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-JlVlUb']
+        ignore line: [Building C object CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
@@ -2473,8 +2473,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_45e12.dir/']
-        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_45e12.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all -Wbidi-chars=any -o /tmp/ccnatldB.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_20d95.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_20d95.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all -Wbidi-chars=any -o /tmp/cc1WNv7a.s]
         ignore line: [GNU C23 (Ubuntu 15.2.0-16ubuntu1) version 15.2.0 (x86_64-linux-gnu)]
         ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
         ignore line: []
@@ -2491,14 +2491,14 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: edd70396dcc669433a92073f97309866]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_45e12.dir/']
-        ignore line: [ /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o /tmp/ccnatldB.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_20d95.dir/']
+        ignore line: [ /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o /tmp/cc1WNv7a.s]
         ignore line: [GNU assembler version 2.46 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.46]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_45e12]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_45e12.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_20d95]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_20d95.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper]
@@ -2511,13 +2511,13 @@ events:
         ignore line: [gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) ]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_45e12' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_45e12.']
-        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cciEoSTr.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_45e12 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_20d95' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_20d95.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cceArMs4.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_20d95 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
           arg [/usr/libexec/gcc/x86_64-linux-gnu/15/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/cciEoSTr.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cceArMs4.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -2535,7 +2535,7 @@ events:
           arg [-znow] ==> ignore
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_45e12] ==> ignore
+          arg [cmTC_20d95] ==> ignore
           arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o]
@@ -2550,7 +2550,7 @@ events:
           arg [-L/lib] ==> dir [/lib]
           arg [-L/usr/lib] ==> dir [/usr/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lgcc] ==> lib [gcc]
           arg [--push-state] ==> ignore
           arg [--as-needed] ==> ignore
@@ -2565,7 +2565,7 @@ events:
           arg [/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
         ignore line: [collect2 version 15.2.0]
-        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cciEoSTr.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_45e12 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_45e12.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/cceArMs4.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_20d95 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_20d95.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
         linker tool for 'C': /usr/bin/ld
         collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
         collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
@@ -2605,7 +2605,7 @@ events:
       - "/usr/share/cmake-4.2/Modules/FetchContent.cmake:2155:EVAL:2 (__FetchContent_doPopulation)"
       - "/usr/share/cmake-4.2/Modules/FetchContent.cmake:2155 (cmake_language)"
       - "/usr/share/cmake-4.2/Modules/FetchContent.cmake:2394 (__FetchContent_Populate)"
-      - "CMakeLists.txt:10 (FetchContent_MakeAvailable)"
+      - "CMakeLists.txt:11 (FetchContent_MakeAvailable)"
     mode: "program"
     variable: "GIT_EXECUTABLE"
     description: "Git command line client"
@@ -2730,8 +2730,8 @@ events:
     checks:
       - "Performing Test MINIFB_TARGET_WITHOUT_X86"
     directories:
-      source: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-BEO4YC"
-      binary: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-BEO4YC"
+      source: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-84D5iS"
+      binary: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-84D5iS"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -2740,19 +2740,19 @@ events:
       variable: "MINIFB_TARGET_WITHOUT_X86"
       cached: true
       stdout: |
-        Change Dir: '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-BEO4YC'
+        Change Dir: '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-84D5iS'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_497f0/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_497f0.dir/build.make CMakeFiles/cmTC_497f0.dir/build
-        gmake[1]: Entering directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-BEO4YC'
-        Building C object CMakeFiles/cmTC_497f0.dir/src.c.o
-        /usr/bin/cc -DMINIFB_TARGET_WITHOUT_X86   -o CMakeFiles/cmTC_497f0.dir/src.c.o -c "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-BEO4YC/src.c"
-        /home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-BEO4YC/src.c:2:10: error: #error The target is x86
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2bd40/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2bd40.dir/build.make CMakeFiles/cmTC_2bd40.dir/build
+        gmake[1]: Entering directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-84D5iS'
+        Building C object CMakeFiles/cmTC_2bd40.dir/src.c.o
+        /usr/bin/cc -DMINIFB_TARGET_WITHOUT_X86   -o CMakeFiles/cmTC_2bd40.dir/src.c.o -c /home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-84D5iS/src.c
+        /home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-84D5iS/src.c:2:10: error: #error The target is x86
             2 |         #error The target is x86
               |          ^~~~~
-        gmake[1]: *** [CMakeFiles/cmTC_497f0.dir/build.make:81: CMakeFiles/cmTC_497f0.dir/src.c.o] Error 1
-        gmake[1]: Leaving directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-BEO4YC'
-        gmake: *** [Makefile:134: cmTC_497f0/fast] Error 2
+        gmake[1]: *** [CMakeFiles/cmTC_2bd40.dir/build.make:81: CMakeFiles/cmTC_2bd40.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-84D5iS'
+        gmake: *** [Makefile:134: cmTC_2bd40/fast] Error 2
         
       exitCode: 2
   -
@@ -2765,8 +2765,8 @@ events:
     checks:
       - "Performing Test MINIFB_HAS_X86_64_V2_FLAGS"
     directories:
-      source: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-PoxnNu"
-      binary: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-PoxnNu"
+      source: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-UXeZzv"
+      binary: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-UXeZzv"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -2775,17 +2775,17 @@ events:
       variable: "MINIFB_HAS_X86_64_V2_FLAGS"
       cached: true
       stdout: |
-        Change Dir: '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-PoxnNu'
+        Change Dir: '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-UXeZzv'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ab9bc/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_ab9bc.dir/build.make CMakeFiles/cmTC_ab9bc.dir/build
-        gmake[1]: Entering directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-PoxnNu'
-        Building C object CMakeFiles/cmTC_ab9bc.dir/src.c.o
-        /usr/bin/cc -DMINIFB_HAS_X86_64_V2_FLAGS  -march=x86-64-v2 -o CMakeFiles/cmTC_ab9bc.dir/src.c.o -c "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-PoxnNu/src.c"
-        Linking C executable cmTC_ab9bc
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ab9bc.dir/link.txt --verbose=1
-        /usr/bin/cc CMakeFiles/cmTC_ab9bc.dir/src.c.o -o cmTC_ab9bc
-        gmake[1]: Leaving directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-PoxnNu'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_92afc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_92afc.dir/build.make CMakeFiles/cmTC_92afc.dir/build
+        gmake[1]: Entering directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-UXeZzv'
+        Building C object CMakeFiles/cmTC_92afc.dir/src.c.o
+        /usr/bin/cc -DMINIFB_HAS_X86_64_V2_FLAGS  -march=x86-64-v2 -o CMakeFiles/cmTC_92afc.dir/src.c.o -c /home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-UXeZzv/src.c
+        Linking C executable cmTC_92afc
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_92afc.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_92afc.dir/src.c.o -o cmTC_92afc
+        gmake[1]: Leaving directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-UXeZzv'
         
       exitCode: 0
   -
@@ -2798,8 +2798,8 @@ events:
     checks:
       - "Performing Test MINIFB_HAS_X86_64_V3_FLAGS"
     directories:
-      source: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-oSjxPI"
-      binary: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-oSjxPI"
+      source: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-hWzKrS"
+      binary: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-hWzKrS"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -2808,17 +2808,17 @@ events:
       variable: "MINIFB_HAS_X86_64_V3_FLAGS"
       cached: true
       stdout: |
-        Change Dir: '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-oSjxPI'
+        Change Dir: '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-hWzKrS'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_9defd/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_9defd.dir/build.make CMakeFiles/cmTC_9defd.dir/build
-        gmake[1]: Entering directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-oSjxPI'
-        Building C object CMakeFiles/cmTC_9defd.dir/src.c.o
-        /usr/bin/cc -DMINIFB_HAS_X86_64_V3_FLAGS  -march=x86-64-v3 -o CMakeFiles/cmTC_9defd.dir/src.c.o -c "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-oSjxPI/src.c"
-        Linking C executable cmTC_9defd
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9defd.dir/link.txt --verbose=1
-        /usr/bin/cc CMakeFiles/cmTC_9defd.dir/src.c.o -o cmTC_9defd
-        gmake[1]: Leaving directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-oSjxPI'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5d149/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5d149.dir/build.make CMakeFiles/cmTC_5d149.dir/build
+        gmake[1]: Entering directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-hWzKrS'
+        Building C object CMakeFiles/cmTC_5d149.dir/src.c.o
+        /usr/bin/cc -DMINIFB_HAS_X86_64_V3_FLAGS  -march=x86-64-v3 -o CMakeFiles/cmTC_5d149.dir/src.c.o -c /home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-hWzKrS/src.c
+        Linking C executable cmTC_5d149
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5d149.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_5d149.dir/src.c.o -o cmTC_5d149
+        gmake[1]: Leaving directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-hWzKrS'
         
       exitCode: 0
   -
@@ -2932,24 +2932,7 @@ events:
       - "/usr/local/include/GL/gl.h"
       - "/usr/local/GL/gl.h"
       - "/usr/include/x86_64-linux-gnu/GL/gl.h"
-      - "/usr/include/GL/gl.h"
-      - "/usr/GL/gl.h"
-      - "/include/x86_64-linux-gnu/GL/gl.h"
-      - "/include/GL/gl.h"
-      - "/usr/X11R6/include/x86_64-linux-gnu/GL/gl.h"
-      - "/usr/X11R6/include/GL/gl.h"
-      - "/usr/X11R6/GL/gl.h"
-      - "/usr/pkg/include/x86_64-linux-gnu/GL/gl.h"
-      - "/usr/pkg/include/GL/gl.h"
-      - "/usr/pkg/GL/gl.h"
-      - "/opt/include/x86_64-linux-gnu/GL/gl.h"
-      - "/opt/include/GL/gl.h"
-      - "/opt/GL/gl.h"
-      - "/usr/include/X11/GL/gl.h"
-      - "/usr/share/doc/NVIDIA_GLX-1.0/include/GL/gl.h"
-      - "/usr/openwin/share/include/GL/gl.h"
-      - "/opt/graphics/OpenGL/include/GL/gl.h"
-    found: false
+    found: "/usr/include/"
     search_context:
       ENV{PATH}:
         - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
@@ -3105,21 +3088,7 @@ events:
       - "/usr/local/include/GL/glx.h"
       - "/usr/local/GL/glx.h"
       - "/usr/include/x86_64-linux-gnu/GL/glx.h"
-      - "/usr/include/GL/glx.h"
-      - "/usr/GL/glx.h"
-      - "/include/x86_64-linux-gnu/GL/glx.h"
-      - "/include/GL/glx.h"
-      - "/usr/X11R6/include/x86_64-linux-gnu/GL/glx.h"
-      - "/usr/X11R6/include/GL/glx.h"
-      - "/usr/X11R6/GL/glx.h"
-      - "/usr/pkg/include/x86_64-linux-gnu/GL/glx.h"
-      - "/usr/pkg/include/GL/glx.h"
-      - "/usr/pkg/GL/glx.h"
-      - "/opt/include/x86_64-linux-gnu/GL/glx.h"
-      - "/opt/include/GL/glx.h"
-      - "/opt/GL/glx.h"
-      - "/usr/include/X11/GL/glx.h"
-    found: false
+    found: "/usr/include/"
     search_context:
       ENV{PATH}:
         - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
@@ -3275,21 +3244,7 @@ events:
       - "/usr/local/include/EGL/egl.h"
       - "/usr/local/EGL/egl.h"
       - "/usr/include/x86_64-linux-gnu/EGL/egl.h"
-      - "/usr/include/EGL/egl.h"
-      - "/usr/EGL/egl.h"
-      - "/include/x86_64-linux-gnu/EGL/egl.h"
-      - "/include/EGL/egl.h"
-      - "/usr/X11R6/include/x86_64-linux-gnu/EGL/egl.h"
-      - "/usr/X11R6/include/EGL/egl.h"
-      - "/usr/X11R6/EGL/egl.h"
-      - "/usr/pkg/include/x86_64-linux-gnu/EGL/egl.h"
-      - "/usr/pkg/include/EGL/egl.h"
-      - "/usr/pkg/EGL/egl.h"
-      - "/opt/include/x86_64-linux-gnu/EGL/egl.h"
-      - "/opt/include/EGL/egl.h"
-      - "/opt/EGL/egl.h"
-      - "/usr/include/X11/EGL/egl.h"
-    found: false
+    found: "/usr/include/"
     search_context:
       ENV{PATH}:
         - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
@@ -3445,21 +3400,7 @@ events:
       - "/usr/local/include/GLES2/gl2.h"
       - "/usr/local/GLES2/gl2.h"
       - "/usr/include/x86_64-linux-gnu/GLES2/gl2.h"
-      - "/usr/include/GLES2/gl2.h"
-      - "/usr/GLES2/gl2.h"
-      - "/include/x86_64-linux-gnu/GLES2/gl2.h"
-      - "/include/GLES2/gl2.h"
-      - "/usr/X11R6/include/x86_64-linux-gnu/GLES2/gl2.h"
-      - "/usr/X11R6/include/GLES2/gl2.h"
-      - "/usr/X11R6/GLES2/gl2.h"
-      - "/usr/pkg/include/x86_64-linux-gnu/GLES2/gl2.h"
-      - "/usr/pkg/include/GLES2/gl2.h"
-      - "/usr/pkg/GLES2/gl2.h"
-      - "/opt/include/x86_64-linux-gnu/GLES2/gl2.h"
-      - "/opt/include/GLES2/gl2.h"
-      - "/opt/GLES2/gl2.h"
-      - "/usr/include/X11/GLES2/gl2.h"
-    found: false
+    found: "/usr/include/"
     search_context:
       ENV{PATH}:
         - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
@@ -3615,21 +3556,7 @@ events:
       - "/usr/local/include/GLES3/gl3.h"
       - "/usr/local/GLES3/gl3.h"
       - "/usr/include/x86_64-linux-gnu/GLES3/gl3.h"
-      - "/usr/include/GLES3/gl3.h"
-      - "/usr/GLES3/gl3.h"
-      - "/include/x86_64-linux-gnu/GLES3/gl3.h"
-      - "/include/GLES3/gl3.h"
-      - "/usr/X11R6/include/x86_64-linux-gnu/GLES3/gl3.h"
-      - "/usr/X11R6/include/GLES3/gl3.h"
-      - "/usr/X11R6/GLES3/gl3.h"
-      - "/usr/pkg/include/x86_64-linux-gnu/GLES3/gl3.h"
-      - "/usr/pkg/include/GLES3/gl3.h"
-      - "/usr/pkg/GLES3/gl3.h"
-      - "/opt/include/x86_64-linux-gnu/GLES3/gl3.h"
-      - "/opt/include/GLES3/gl3.h"
-      - "/opt/GLES3/gl3.h"
-      - "/usr/include/X11/GLES3/gl3.h"
-    found: false
+    found: "/usr/include/"
     search_context:
       ENV{PATH}:
         - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
@@ -3976,2523 +3903,6 @@ events:
       - "/opt/GL/glu.h"
       - "/usr/include/X11/GL/glu.h"
     found: false
-    search_context:
-      ENV{PATH}:
-        - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
-        - "/usr/local/sbin"
-        - "/usr/local/bin"
-        - "/usr/sbin"
-        - "/usr/bin"
-        - "/sbin"
-        - "/bin"
-        - "/usr/games"
-        - "/usr/local/games"
-        - "/usr/lib/wsl/lib"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath"
-        - "/mnt/c/WINDOWS/system32"
-        - "/mnt/c/WINDOWS"
-        - "/mnt/c/WINDOWS/System32/Wbem"
-        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-        - "/mnt/c/WINDOWS/System32/OpenSSH/"
-        - "/mnt/c/Program Files/dotnet/"
-        - "/mnt/c/Program Files/Git/cmd"
-        - "/mnt/c/Program Files/nodejs/"
-        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-        - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-        - "/mnt/c/Program Files/Git LFS"
-        - "/mnt/c/msys64/mingw64/bin"
-        - "/mnt/c/msys64/ucrt64/bin"
-        - "/mnt/c/Program Files/CMake/bin"
-        - "/mnt/c/Program Files/WSL/"
-        - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin"
-        - "/mnt/c/Users/vlad/.dotnet/tools"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama"
-        - "/snap/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_INCLUDE_PATH:
-        - "/usr/include/X11"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake-4.2/Modules/FindOpenGL.cmake:438 (find_library)"
-      - "build/_deps/minifb-src/CMakeLists.txt:606 (find_package)"
-    mode: "library"
-    variable: "OPENGL_opengl_LIBRARY"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "OpenGL"
-    candidate_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/"
-      - "/opt/"
-      - "/usr/lib/X11/"
-    searched_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/"
-      - "/opt/"
-      - "/usr/lib/X11/"
-    found: false
-    search_context:
-      ENV{PATH}:
-        - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
-        - "/usr/local/sbin"
-        - "/usr/local/bin"
-        - "/usr/sbin"
-        - "/usr/bin"
-        - "/sbin"
-        - "/bin"
-        - "/usr/games"
-        - "/usr/local/games"
-        - "/usr/lib/wsl/lib"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath"
-        - "/mnt/c/WINDOWS/system32"
-        - "/mnt/c/WINDOWS"
-        - "/mnt/c/WINDOWS/System32/Wbem"
-        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-        - "/mnt/c/WINDOWS/System32/OpenSSH/"
-        - "/mnt/c/Program Files/dotnet/"
-        - "/mnt/c/Program Files/Git/cmd"
-        - "/mnt/c/Program Files/nodejs/"
-        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-        - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-        - "/mnt/c/Program Files/Git LFS"
-        - "/mnt/c/msys64/mingw64/bin"
-        - "/mnt/c/msys64/ucrt64/bin"
-        - "/mnt/c/Program Files/CMake/bin"
-        - "/mnt/c/Program Files/WSL/"
-        - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin"
-        - "/mnt/c/Users/vlad/.dotnet/tools"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama"
-        - "/snap/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "/usr/lib/X11"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake-4.2/Modules/FindOpenGL.cmake:443 (find_library)"
-      - "build/_deps/minifb-src/CMakeLists.txt:606 (find_package)"
-    mode: "library"
-    variable: "OPENGL_glx_LIBRARY"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "GLX"
-    candidate_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/libglvnd/"
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/libglvnd/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/libglvnd/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/libglvnd/"
-      - "/usr/sbin/"
-      - "/usr/bin/libglvnd/"
-      - "/usr/bin/"
-      - "/sbin/libglvnd/"
-      - "/sbin/"
-      - "/bin/libglvnd/"
-      - "/bin/"
-      - "/usr/games/libglvnd/"
-      - "/usr/games/"
-      - "/usr/local/games/libglvnd/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/libglvnd/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/libglvnd/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/libglvnd/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/libglvnd/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/libglvnd/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/libglvnd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/libglvnd/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/libglvnd/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/libglvnd/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/libglvnd/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/libglvnd/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/libglvnd/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/libglvnd/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/libglvnd/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/libglvnd/"
-      - "/usr/local/lib/"
-      - "/usr/local/libglvnd/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/libglvnd/"
-      - "/usr/lib/"
-      - "/usr/libglvnd/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/libglvnd/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/libglvnd/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/libglvnd/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/libglvnd/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/libglvnd/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/libglvnd/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/libglvnd/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/libglvnd/"
-      - "/opt/lib/"
-      - "/opt/libglvnd/"
-      - "/opt/"
-      - "/usr/lib/X11/libglvnd/"
-      - "/usr/lib/X11/"
-    searched_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/libglvnd/"
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/libglvnd/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/libglvnd/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/libglvnd/"
-      - "/usr/sbin/"
-      - "/usr/bin/libglvnd/"
-      - "/usr/bin/"
-      - "/sbin/libglvnd/"
-      - "/sbin/"
-      - "/bin/libglvnd/"
-      - "/bin/"
-      - "/usr/games/libglvnd/"
-      - "/usr/games/"
-      - "/usr/local/games/libglvnd/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/libglvnd/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/libglvnd/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/libglvnd/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/libglvnd/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/libglvnd/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/libglvnd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/libglvnd/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/libglvnd/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/libglvnd/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/libglvnd/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/libglvnd/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/libglvnd/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/libglvnd/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/libglvnd/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/libglvnd/"
-      - "/usr/local/lib/"
-      - "/usr/local/libglvnd/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/libglvnd/"
-      - "/usr/lib/"
-      - "/usr/libglvnd/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/libglvnd/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/libglvnd/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/libglvnd/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/libglvnd/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/libglvnd/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/libglvnd/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/libglvnd/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/libglvnd/"
-      - "/opt/lib/"
-      - "/opt/libglvnd/"
-      - "/opt/"
-      - "/usr/lib/X11/libglvnd/"
-      - "/usr/lib/X11/"
-    found: false
-    search_context:
-      ENV{PATH}:
-        - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
-        - "/usr/local/sbin"
-        - "/usr/local/bin"
-        - "/usr/sbin"
-        - "/usr/bin"
-        - "/sbin"
-        - "/bin"
-        - "/usr/games"
-        - "/usr/local/games"
-        - "/usr/lib/wsl/lib"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath"
-        - "/mnt/c/WINDOWS/system32"
-        - "/mnt/c/WINDOWS"
-        - "/mnt/c/WINDOWS/System32/Wbem"
-        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-        - "/mnt/c/WINDOWS/System32/OpenSSH/"
-        - "/mnt/c/Program Files/dotnet/"
-        - "/mnt/c/Program Files/Git/cmd"
-        - "/mnt/c/Program Files/nodejs/"
-        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-        - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-        - "/mnt/c/Program Files/Git LFS"
-        - "/mnt/c/msys64/mingw64/bin"
-        - "/mnt/c/msys64/ucrt64/bin"
-        - "/mnt/c/Program Files/CMake/bin"
-        - "/mnt/c/Program Files/WSL/"
-        - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin"
-        - "/mnt/c/Users/vlad/.dotnet/tools"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama"
-        - "/snap/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "/usr/lib/X11"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake-4.2/Modules/FindOpenGL.cmake:449 (find_library)"
-      - "build/_deps/minifb-src/CMakeLists.txt:606 (find_package)"
-    mode: "library"
-    variable: "OPENGL_egl_LIBRARY"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "EGL"
-    candidate_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/libglvnd/"
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/libglvnd/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/libglvnd/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/libglvnd/"
-      - "/usr/sbin/"
-      - "/usr/bin/libglvnd/"
-      - "/usr/bin/"
-      - "/sbin/libglvnd/"
-      - "/sbin/"
-      - "/bin/libglvnd/"
-      - "/bin/"
-      - "/usr/games/libglvnd/"
-      - "/usr/games/"
-      - "/usr/local/games/libglvnd/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/libglvnd/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/libglvnd/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/libglvnd/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/libglvnd/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/libglvnd/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/libglvnd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/libglvnd/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/libglvnd/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/libglvnd/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/libglvnd/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/libglvnd/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/libglvnd/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/libglvnd/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/libglvnd/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/libglvnd/"
-      - "/usr/local/lib/"
-      - "/usr/local/libglvnd/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/libglvnd/"
-      - "/usr/lib/"
-      - "/usr/libglvnd/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/libglvnd/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/libglvnd/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/libglvnd/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/libglvnd/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/libglvnd/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/libglvnd/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/libglvnd/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/libglvnd/"
-      - "/opt/lib/"
-      - "/opt/libglvnd/"
-      - "/opt/"
-      - "/usr/lib/X11/libglvnd/"
-      - "/usr/lib/X11/"
-    searched_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/libglvnd/"
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/libglvnd/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/libglvnd/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/libglvnd/"
-      - "/usr/sbin/"
-      - "/usr/bin/libglvnd/"
-      - "/usr/bin/"
-      - "/sbin/libglvnd/"
-      - "/sbin/"
-      - "/bin/libglvnd/"
-      - "/bin/"
-      - "/usr/games/libglvnd/"
-      - "/usr/games/"
-      - "/usr/local/games/libglvnd/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/libglvnd/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/libglvnd/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/libglvnd/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/libglvnd/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/libglvnd/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/libglvnd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/libglvnd/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/libglvnd/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/libglvnd/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/libglvnd/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/libglvnd/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/libglvnd/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/libglvnd/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/libglvnd/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/libglvnd/"
-      - "/usr/local/lib/"
-      - "/usr/local/libglvnd/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/libglvnd/"
-      - "/usr/lib/"
-      - "/usr/libglvnd/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/libglvnd/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/libglvnd/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/libglvnd/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/libglvnd/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/libglvnd/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/libglvnd/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/libglvnd/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/libglvnd/"
-      - "/opt/lib/"
-      - "/opt/libglvnd/"
-      - "/opt/"
-      - "/usr/lib/X11/libglvnd/"
-      - "/usr/lib/X11/"
-    found: false
-    search_context:
-      ENV{PATH}:
-        - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
-        - "/usr/local/sbin"
-        - "/usr/local/bin"
-        - "/usr/sbin"
-        - "/usr/bin"
-        - "/sbin"
-        - "/bin"
-        - "/usr/games"
-        - "/usr/local/games"
-        - "/usr/lib/wsl/lib"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath"
-        - "/mnt/c/WINDOWS/system32"
-        - "/mnt/c/WINDOWS"
-        - "/mnt/c/WINDOWS/System32/Wbem"
-        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-        - "/mnt/c/WINDOWS/System32/OpenSSH/"
-        - "/mnt/c/Program Files/dotnet/"
-        - "/mnt/c/Program Files/Git/cmd"
-        - "/mnt/c/Program Files/nodejs/"
-        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-        - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-        - "/mnt/c/Program Files/Git LFS"
-        - "/mnt/c/msys64/mingw64/bin"
-        - "/mnt/c/msys64/ucrt64/bin"
-        - "/mnt/c/Program Files/CMake/bin"
-        - "/mnt/c/Program Files/WSL/"
-        - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin"
-        - "/mnt/c/Users/vlad/.dotnet/tools"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama"
-        - "/snap/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "/usr/lib/X11"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake-4.2/Modules/FindOpenGL.cmake:455 (find_library)"
-      - "build/_deps/minifb-src/CMakeLists.txt:606 (find_package)"
-    mode: "library"
-    variable: "OPENGL_gles2_LIBRARY"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "GLESv2"
-    candidate_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/"
-      - "/opt/"
-      - "/usr/lib/X11/"
-    searched_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/"
-      - "/opt/"
-      - "/usr/lib/X11/"
-    found: false
-    search_context:
-      ENV{PATH}:
-        - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
-        - "/usr/local/sbin"
-        - "/usr/local/bin"
-        - "/usr/sbin"
-        - "/usr/bin"
-        - "/sbin"
-        - "/bin"
-        - "/usr/games"
-        - "/usr/local/games"
-        - "/usr/lib/wsl/lib"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath"
-        - "/mnt/c/WINDOWS/system32"
-        - "/mnt/c/WINDOWS"
-        - "/mnt/c/WINDOWS/System32/Wbem"
-        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-        - "/mnt/c/WINDOWS/System32/OpenSSH/"
-        - "/mnt/c/Program Files/dotnet/"
-        - "/mnt/c/Program Files/Git/cmd"
-        - "/mnt/c/Program Files/nodejs/"
-        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-        - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-        - "/mnt/c/Program Files/Git LFS"
-        - "/mnt/c/msys64/mingw64/bin"
-        - "/mnt/c/msys64/ucrt64/bin"
-        - "/mnt/c/Program Files/CMake/bin"
-        - "/mnt/c/Program Files/WSL/"
-        - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin"
-        - "/mnt/c/Users/vlad/.dotnet/tools"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama"
-        - "/snap/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "/usr/lib/X11"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake-4.2/Modules/FindOpenGL.cmake:460 (find_library)"
-      - "build/_deps/minifb-src/CMakeLists.txt:606 (find_package)"
-    mode: "library"
-    variable: "OPENGL_gles3_LIBRARY"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "GLESv3"
-      - "GLESv2"
-    candidate_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/"
-      - "/opt/"
-      - "/usr/lib/X11/"
-    searched_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/"
-      - "/opt/"
-      - "/usr/lib/X11/"
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/"
-      - "/opt/"
-      - "/usr/lib/X11/"
-    found: false
-    search_context:
-      ENV{PATH}:
-        - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
-        - "/usr/local/sbin"
-        - "/usr/local/bin"
-        - "/usr/sbin"
-        - "/usr/bin"
-        - "/sbin"
-        - "/bin"
-        - "/usr/games"
-        - "/usr/local/games"
-        - "/usr/lib/wsl/lib"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath"
-        - "/mnt/c/WINDOWS/system32"
-        - "/mnt/c/WINDOWS"
-        - "/mnt/c/WINDOWS/System32/Wbem"
-        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-        - "/mnt/c/WINDOWS/System32/OpenSSH/"
-        - "/mnt/c/Program Files/dotnet/"
-        - "/mnt/c/Program Files/Git/cmd"
-        - "/mnt/c/Program Files/nodejs/"
-        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-        - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-        - "/mnt/c/Program Files/Git LFS"
-        - "/mnt/c/msys64/mingw64/bin"
-        - "/mnt/c/msys64/ucrt64/bin"
-        - "/mnt/c/Program Files/CMake/bin"
-        - "/mnt/c/Program Files/WSL/"
-        - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin"
-        - "/mnt/c/Users/vlad/.dotnet/tools"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama"
-        - "/snap/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "/usr/lib/X11"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake-4.2/Modules/FindOpenGL.cmake:466 (find_library)"
-      - "build/_deps/minifb-src/CMakeLists.txt:606 (find_package)"
-    mode: "library"
-    variable: "OPENGL_glu_LIBRARY"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "GLU"
-      - "MesaGLU"
-    candidate_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/"
-      - "/opt/"
-      - "/usr/lib/X11/"
-      - "/opt/graphics/OpenGL/lib/"
-      - "/usr/openwin/lib/"
-      - "/usr/shlib/"
-    searched_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/"
-      - "/opt/"
-      - "/usr/lib/X11/"
-      - "/opt/graphics/OpenGL/lib/"
-      - "/usr/openwin/lib/"
-      - "/usr/shlib/"
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/"
-      - "/opt/"
-      - "/usr/lib/X11/"
-      - "/opt/graphics/OpenGL/lib/"
-      - "/usr/openwin/lib/"
-      - "/usr/shlib/"
-    found: false
-    search_context:
-      ENV{PATH}:
-        - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
-        - "/usr/local/sbin"
-        - "/usr/local/bin"
-        - "/usr/sbin"
-        - "/usr/bin"
-        - "/sbin"
-        - "/bin"
-        - "/usr/games"
-        - "/usr/local/games"
-        - "/usr/lib/wsl/lib"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath"
-        - "/mnt/c/WINDOWS/system32"
-        - "/mnt/c/WINDOWS"
-        - "/mnt/c/WINDOWS/System32/Wbem"
-        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-        - "/mnt/c/WINDOWS/System32/OpenSSH/"
-        - "/mnt/c/Program Files/dotnet/"
-        - "/mnt/c/Program Files/Git/cmd"
-        - "/mnt/c/Program Files/nodejs/"
-        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-        - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-        - "/mnt/c/Program Files/Git LFS"
-        - "/mnt/c/msys64/mingw64/bin"
-        - "/mnt/c/msys64/ucrt64/bin"
-        - "/mnt/c/Program Files/CMake/bin"
-        - "/mnt/c/Program Files/WSL/"
-        - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin"
-        - "/mnt/c/Users/vlad/.dotnet/tools"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama"
-        - "/snap/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "/usr/lib/X11"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake-4.2/Modules/FindOpenGL.cmake:521 (find_library)"
-      - "build/_deps/minifb-src/CMakeLists.txt:606 (find_package)"
-    mode: "library"
-    variable: "OPENGL_gl_LIBRARY"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "GL"
-      - "MesaGL"
-    candidate_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/libglvnd/"
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/libglvnd/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/libglvnd/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/libglvnd/"
-      - "/usr/sbin/"
-      - "/usr/bin/libglvnd/"
-      - "/usr/bin/"
-      - "/sbin/libglvnd/"
-      - "/sbin/"
-      - "/bin/libglvnd/"
-      - "/bin/"
-      - "/usr/games/libglvnd/"
-      - "/usr/games/"
-      - "/usr/local/games/libglvnd/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/libglvnd/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/libglvnd/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/libglvnd/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/libglvnd/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/libglvnd/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/libglvnd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/libglvnd/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/libglvnd/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/libglvnd/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/libglvnd/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/libglvnd/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/libglvnd/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/libglvnd/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/libglvnd/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/libglvnd/"
-      - "/usr/local/lib/"
-      - "/usr/local/libglvnd/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/libglvnd/"
-      - "/usr/lib/"
-      - "/usr/libglvnd/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/libglvnd/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/libglvnd/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/libglvnd/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/libglvnd/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/libglvnd/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/libglvnd/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/libglvnd/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/libglvnd/"
-      - "/opt/lib/"
-      - "/opt/libglvnd/"
-      - "/opt/"
-      - "/usr/lib/X11/libglvnd/"
-      - "/usr/lib/X11/"
-      - "/opt/graphics/OpenGL/lib/libglvnd/"
-      - "/opt/graphics/OpenGL/lib/"
-      - "/usr/openwin/lib/libglvnd/"
-      - "/usr/openwin/lib/"
-      - "/usr/shlib/libglvnd/"
-      - "/usr/shlib/"
-    searched_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/libglvnd/"
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/libglvnd/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/libglvnd/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/libglvnd/"
-      - "/usr/sbin/"
-      - "/usr/bin/libglvnd/"
-      - "/usr/bin/"
-      - "/sbin/libglvnd/"
-      - "/sbin/"
-      - "/bin/libglvnd/"
-      - "/bin/"
-      - "/usr/games/libglvnd/"
-      - "/usr/games/"
-      - "/usr/local/games/libglvnd/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/libglvnd/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/libglvnd/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/libglvnd/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/libglvnd/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/libglvnd/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/libglvnd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/libglvnd/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/libglvnd/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/libglvnd/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/libglvnd/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/libglvnd/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/libglvnd/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/libglvnd/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/libglvnd/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/libglvnd/"
-      - "/usr/local/lib/"
-      - "/usr/local/libglvnd/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/libglvnd/"
-      - "/usr/lib/"
-      - "/usr/libglvnd/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/libglvnd/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/libglvnd/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/libglvnd/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/libglvnd/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/libglvnd/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/libglvnd/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/libglvnd/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/libglvnd/"
-      - "/opt/lib/"
-      - "/opt/libglvnd/"
-      - "/opt/"
-      - "/usr/lib/X11/libglvnd/"
-      - "/usr/lib/X11/"
-      - "/opt/graphics/OpenGL/lib/libglvnd/"
-      - "/opt/graphics/OpenGL/lib/"
-      - "/usr/openwin/lib/libglvnd/"
-      - "/usr/openwin/lib/"
-      - "/usr/shlib/libglvnd/"
-      - "/usr/shlib/"
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/libglvnd/"
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/libglvnd/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/libglvnd/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/libglvnd/"
-      - "/usr/sbin/"
-      - "/usr/bin/libglvnd/"
-      - "/usr/bin/"
-      - "/sbin/libglvnd/"
-      - "/sbin/"
-      - "/bin/libglvnd/"
-      - "/bin/"
-      - "/usr/games/libglvnd/"
-      - "/usr/games/"
-      - "/usr/local/games/libglvnd/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/libglvnd/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/libglvnd/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/libglvnd/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/libglvnd/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/libglvnd/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/libglvnd/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/libglvnd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/libglvnd/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/libglvnd/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/libglvnd/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/libglvnd/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/libglvnd/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/libglvnd/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/libglvnd/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/libglvnd/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/libglvnd/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/libglvnd/"
-      - "/snap/bin/"
-      - "/usr/local/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/local/lib/x86_64-linux-gnu/"
-      - "/usr/local/lib/libglvnd/"
-      - "/usr/local/lib/"
-      - "/usr/local/libglvnd/"
-      - "/usr/local/"
-      - "/usr/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/lib/x86_64-linux-gnu/"
-      - "/usr/lib/libglvnd/"
-      - "/usr/lib/"
-      - "/usr/libglvnd/"
-      - "/usr/"
-      - "/lib/x86_64-linux-gnu/libglvnd/"
-      - "/lib/x86_64-linux-gnu/"
-      - "/lib/libglvnd/"
-      - "/lib/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/X11R6/lib/x86_64-linux-gnu/"
-      - "/usr/X11R6/lib/libglvnd/"
-      - "/usr/X11R6/lib/"
-      - "/usr/X11R6/libglvnd/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/libglvnd/"
-      - "/usr/pkg/lib/x86_64-linux-gnu/"
-      - "/usr/pkg/lib/libglvnd/"
-      - "/usr/pkg/lib/"
-      - "/usr/pkg/libglvnd/"
-      - "/usr/pkg/"
-      - "/opt/lib/x86_64-linux-gnu/libglvnd/"
-      - "/opt/lib/x86_64-linux-gnu/"
-      - "/opt/lib/libglvnd/"
-      - "/opt/lib/"
-      - "/opt/libglvnd/"
-      - "/opt/"
-      - "/usr/lib/X11/libglvnd/"
-      - "/usr/lib/X11/"
-      - "/opt/graphics/OpenGL/lib/libglvnd/"
-      - "/opt/graphics/OpenGL/lib/"
-      - "/usr/openwin/lib/libglvnd/"
-      - "/usr/openwin/lib/"
-      - "/usr/shlib/libglvnd/"
-      - "/usr/shlib/"
-    found: false
-    search_context:
-      ENV{PATH}:
-        - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
-        - "/usr/local/sbin"
-        - "/usr/local/bin"
-        - "/usr/sbin"
-        - "/usr/bin"
-        - "/sbin"
-        - "/bin"
-        - "/usr/games"
-        - "/usr/local/games"
-        - "/usr/lib/wsl/lib"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath"
-        - "/mnt/c/WINDOWS/system32"
-        - "/mnt/c/WINDOWS"
-        - "/mnt/c/WINDOWS/System32/Wbem"
-        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-        - "/mnt/c/WINDOWS/System32/OpenSSH/"
-        - "/mnt/c/Program Files/dotnet/"
-        - "/mnt/c/Program Files/Git/cmd"
-        - "/mnt/c/Program Files/nodejs/"
-        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-        - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-        - "/mnt/c/Program Files/Git LFS"
-        - "/mnt/c/msys64/mingw64/bin"
-        - "/mnt/c/msys64/ucrt64/bin"
-        - "/mnt/c/Program Files/CMake/bin"
-        - "/mnt/c/Program Files/WSL/"
-        - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin"
-        - "/mnt/c/Users/vlad/.dotnet/tools"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama"
-        - "/snap/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "/usr/lib/X11"
-...
-
----
-events:
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake-4.2/Modules/FindOpenGL.cmake:408 (find_path)"
-      - "build/_deps/minifb-src/CMakeLists.txt:606 (find_package)"
-    mode: "path"
-    variable: "OPENGL_INCLUDE_DIR"
-    description: "Path to a file."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "GL/gl.h"
-    candidate_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/include/x86_64-linux-gnu/"
-      - "/usr/local/include/"
-      - "/usr/local/"
-      - "/usr/include/x86_64-linux-gnu/"
-      - "/usr/include/"
-      - "/usr/"
-      - "/include/x86_64-linux-gnu/"
-      - "/include/"
-      - "/usr/X11R6/include/x86_64-linux-gnu/"
-      - "/usr/X11R6/include/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/include/x86_64-linux-gnu/"
-      - "/usr/pkg/include/"
-      - "/usr/pkg/"
-      - "/opt/include/x86_64-linux-gnu/"
-      - "/opt/include/"
-      - "/opt/"
-      - "/usr/include/X11/"
-      - "/usr/share/doc/NVIDIA_GLX-1.0/include/"
-      - "/usr/openwin/share/include/"
-      - "/opt/graphics/OpenGL/include/"
-    searched_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/GL/gl.h"
-      - "/usr/local/sbin/GL/gl.h"
-      - "/usr/local/bin/GL/gl.h"
-      - "/usr/sbin/GL/gl.h"
-      - "/usr/bin/GL/gl.h"
-      - "/sbin/GL/gl.h"
-      - "/bin/GL/gl.h"
-      - "/usr/games/GL/gl.h"
-      - "/usr/local/games/GL/gl.h"
-      - "/usr/lib/wsl/lib/GL/gl.h"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/GL/gl.h"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/GL/gl.h"
-      - "/mnt/c/WINDOWS/system32/GL/gl.h"
-      - "/mnt/c/WINDOWS/GL/gl.h"
-      - "/mnt/c/WINDOWS/System32/Wbem/GL/gl.h"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/GL/gl.h"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/GL/gl.h"
-      - "/mnt/c/Program Files/dotnet/GL/gl.h"
-      - "/mnt/c/Program Files/Git/cmd/GL/gl.h"
-      - "/mnt/c/Program Files/nodejs/GL/gl.h"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/GL/gl.h"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/GL/gl.h"
-      - "/mnt/c/Program Files/Git LFS/GL/gl.h"
-      - "/mnt/c/msys64/mingw64/bin/GL/gl.h"
-      - "/mnt/c/msys64/ucrt64/bin/GL/gl.h"
-      - "/mnt/c/Program Files/CMake/bin/GL/gl.h"
-      - "/mnt/c/Program Files/WSL/GL/gl.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/GL/gl.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/GL/gl.h"
-      - "/mnt/c/Users/vlad/.dotnet/tools/GL/gl.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/GL/gl.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/GL/gl.h"
-      - "/snap/bin/GL/gl.h"
-      - "/usr/local/include/x86_64-linux-gnu/GL/gl.h"
-      - "/usr/local/include/GL/gl.h"
-      - "/usr/local/GL/gl.h"
-      - "/usr/include/x86_64-linux-gnu/GL/gl.h"
-    found: "/usr/include/"
-    search_context:
-      ENV{PATH}:
-        - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
-        - "/usr/local/sbin"
-        - "/usr/local/bin"
-        - "/usr/sbin"
-        - "/usr/bin"
-        - "/sbin"
-        - "/bin"
-        - "/usr/games"
-        - "/usr/local/games"
-        - "/usr/lib/wsl/lib"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath"
-        - "/mnt/c/WINDOWS/system32"
-        - "/mnt/c/WINDOWS"
-        - "/mnt/c/WINDOWS/System32/Wbem"
-        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-        - "/mnt/c/WINDOWS/System32/OpenSSH/"
-        - "/mnt/c/Program Files/dotnet/"
-        - "/mnt/c/Program Files/Git/cmd"
-        - "/mnt/c/Program Files/nodejs/"
-        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-        - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-        - "/mnt/c/Program Files/Git LFS"
-        - "/mnt/c/msys64/mingw64/bin"
-        - "/mnt/c/msys64/ucrt64/bin"
-        - "/mnt/c/Program Files/CMake/bin"
-        - "/mnt/c/Program Files/WSL/"
-        - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin"
-        - "/mnt/c/Users/vlad/.dotnet/tools"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama"
-        - "/snap/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_INCLUDE_PATH:
-        - "/usr/include/X11"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake-4.2/Modules/FindOpenGL.cmake:414 (find_path)"
-      - "build/_deps/minifb-src/CMakeLists.txt:606 (find_package)"
-    mode: "path"
-    variable: "OPENGL_GLX_INCLUDE_DIR"
-    description: "Path to a file."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "GL/glx.h"
-    candidate_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/include/x86_64-linux-gnu/"
-      - "/usr/local/include/"
-      - "/usr/local/"
-      - "/usr/include/x86_64-linux-gnu/"
-      - "/usr/include/"
-      - "/usr/"
-      - "/include/x86_64-linux-gnu/"
-      - "/include/"
-      - "/usr/X11R6/include/x86_64-linux-gnu/"
-      - "/usr/X11R6/include/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/include/x86_64-linux-gnu/"
-      - "/usr/pkg/include/"
-      - "/usr/pkg/"
-      - "/opt/include/x86_64-linux-gnu/"
-      - "/opt/include/"
-      - "/opt/"
-      - "/usr/include/X11/"
-    searched_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/GL/glx.h"
-      - "/usr/local/sbin/GL/glx.h"
-      - "/usr/local/bin/GL/glx.h"
-      - "/usr/sbin/GL/glx.h"
-      - "/usr/bin/GL/glx.h"
-      - "/sbin/GL/glx.h"
-      - "/bin/GL/glx.h"
-      - "/usr/games/GL/glx.h"
-      - "/usr/local/games/GL/glx.h"
-      - "/usr/lib/wsl/lib/GL/glx.h"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/GL/glx.h"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/GL/glx.h"
-      - "/mnt/c/WINDOWS/system32/GL/glx.h"
-      - "/mnt/c/WINDOWS/GL/glx.h"
-      - "/mnt/c/WINDOWS/System32/Wbem/GL/glx.h"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/GL/glx.h"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/GL/glx.h"
-      - "/mnt/c/Program Files/dotnet/GL/glx.h"
-      - "/mnt/c/Program Files/Git/cmd/GL/glx.h"
-      - "/mnt/c/Program Files/nodejs/GL/glx.h"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/GL/glx.h"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/GL/glx.h"
-      - "/mnt/c/Program Files/Git LFS/GL/glx.h"
-      - "/mnt/c/msys64/mingw64/bin/GL/glx.h"
-      - "/mnt/c/msys64/ucrt64/bin/GL/glx.h"
-      - "/mnt/c/Program Files/CMake/bin/GL/glx.h"
-      - "/mnt/c/Program Files/WSL/GL/glx.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/GL/glx.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/GL/glx.h"
-      - "/mnt/c/Users/vlad/.dotnet/tools/GL/glx.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/GL/glx.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/GL/glx.h"
-      - "/snap/bin/GL/glx.h"
-      - "/usr/local/include/x86_64-linux-gnu/GL/glx.h"
-      - "/usr/local/include/GL/glx.h"
-      - "/usr/local/GL/glx.h"
-      - "/usr/include/x86_64-linux-gnu/GL/glx.h"
-    found: "/usr/include/"
-    search_context:
-      ENV{PATH}:
-        - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
-        - "/usr/local/sbin"
-        - "/usr/local/bin"
-        - "/usr/sbin"
-        - "/usr/bin"
-        - "/sbin"
-        - "/bin"
-        - "/usr/games"
-        - "/usr/local/games"
-        - "/usr/lib/wsl/lib"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath"
-        - "/mnt/c/WINDOWS/system32"
-        - "/mnt/c/WINDOWS"
-        - "/mnt/c/WINDOWS/System32/Wbem"
-        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-        - "/mnt/c/WINDOWS/System32/OpenSSH/"
-        - "/mnt/c/Program Files/dotnet/"
-        - "/mnt/c/Program Files/Git/cmd"
-        - "/mnt/c/Program Files/nodejs/"
-        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-        - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-        - "/mnt/c/Program Files/Git LFS"
-        - "/mnt/c/msys64/mingw64/bin"
-        - "/mnt/c/msys64/ucrt64/bin"
-        - "/mnt/c/Program Files/CMake/bin"
-        - "/mnt/c/Program Files/WSL/"
-        - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin"
-        - "/mnt/c/Users/vlad/.dotnet/tools"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama"
-        - "/snap/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_INCLUDE_PATH:
-        - "/usr/include/X11"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake-4.2/Modules/FindOpenGL.cmake:415 (find_path)"
-      - "build/_deps/minifb-src/CMakeLists.txt:606 (find_package)"
-    mode: "path"
-    variable: "OPENGL_EGL_INCLUDE_DIR"
-    description: "Path to a file."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "EGL/egl.h"
-    candidate_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/include/x86_64-linux-gnu/"
-      - "/usr/local/include/"
-      - "/usr/local/"
-      - "/usr/include/x86_64-linux-gnu/"
-      - "/usr/include/"
-      - "/usr/"
-      - "/include/x86_64-linux-gnu/"
-      - "/include/"
-      - "/usr/X11R6/include/x86_64-linux-gnu/"
-      - "/usr/X11R6/include/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/include/x86_64-linux-gnu/"
-      - "/usr/pkg/include/"
-      - "/usr/pkg/"
-      - "/opt/include/x86_64-linux-gnu/"
-      - "/opt/include/"
-      - "/opt/"
-      - "/usr/include/X11/"
-    searched_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/EGL/egl.h"
-      - "/usr/local/sbin/EGL/egl.h"
-      - "/usr/local/bin/EGL/egl.h"
-      - "/usr/sbin/EGL/egl.h"
-      - "/usr/bin/EGL/egl.h"
-      - "/sbin/EGL/egl.h"
-      - "/bin/EGL/egl.h"
-      - "/usr/games/EGL/egl.h"
-      - "/usr/local/games/EGL/egl.h"
-      - "/usr/lib/wsl/lib/EGL/egl.h"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/EGL/egl.h"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/EGL/egl.h"
-      - "/mnt/c/WINDOWS/system32/EGL/egl.h"
-      - "/mnt/c/WINDOWS/EGL/egl.h"
-      - "/mnt/c/WINDOWS/System32/Wbem/EGL/egl.h"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/EGL/egl.h"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/EGL/egl.h"
-      - "/mnt/c/Program Files/dotnet/EGL/egl.h"
-      - "/mnt/c/Program Files/Git/cmd/EGL/egl.h"
-      - "/mnt/c/Program Files/nodejs/EGL/egl.h"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/EGL/egl.h"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/EGL/egl.h"
-      - "/mnt/c/Program Files/Git LFS/EGL/egl.h"
-      - "/mnt/c/msys64/mingw64/bin/EGL/egl.h"
-      - "/mnt/c/msys64/ucrt64/bin/EGL/egl.h"
-      - "/mnt/c/Program Files/CMake/bin/EGL/egl.h"
-      - "/mnt/c/Program Files/WSL/EGL/egl.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/EGL/egl.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/EGL/egl.h"
-      - "/mnt/c/Users/vlad/.dotnet/tools/EGL/egl.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/EGL/egl.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/EGL/egl.h"
-      - "/snap/bin/EGL/egl.h"
-      - "/usr/local/include/x86_64-linux-gnu/EGL/egl.h"
-      - "/usr/local/include/EGL/egl.h"
-      - "/usr/local/EGL/egl.h"
-      - "/usr/include/x86_64-linux-gnu/EGL/egl.h"
-    found: "/usr/include/"
-    search_context:
-      ENV{PATH}:
-        - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
-        - "/usr/local/sbin"
-        - "/usr/local/bin"
-        - "/usr/sbin"
-        - "/usr/bin"
-        - "/sbin"
-        - "/bin"
-        - "/usr/games"
-        - "/usr/local/games"
-        - "/usr/lib/wsl/lib"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath"
-        - "/mnt/c/WINDOWS/system32"
-        - "/mnt/c/WINDOWS"
-        - "/mnt/c/WINDOWS/System32/Wbem"
-        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-        - "/mnt/c/WINDOWS/System32/OpenSSH/"
-        - "/mnt/c/Program Files/dotnet/"
-        - "/mnt/c/Program Files/Git/cmd"
-        - "/mnt/c/Program Files/nodejs/"
-        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-        - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-        - "/mnt/c/Program Files/Git LFS"
-        - "/mnt/c/msys64/mingw64/bin"
-        - "/mnt/c/msys64/ucrt64/bin"
-        - "/mnt/c/Program Files/CMake/bin"
-        - "/mnt/c/Program Files/WSL/"
-        - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin"
-        - "/mnt/c/Users/vlad/.dotnet/tools"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama"
-        - "/snap/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_INCLUDE_PATH:
-        - "/usr/include/X11"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake-4.2/Modules/FindOpenGL.cmake:416 (find_path)"
-      - "build/_deps/minifb-src/CMakeLists.txt:606 (find_package)"
-    mode: "path"
-    variable: "OPENGL_GLES2_INCLUDE_DIR"
-    description: "Path to a file."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "GLES2/gl2.h"
-    candidate_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/include/x86_64-linux-gnu/"
-      - "/usr/local/include/"
-      - "/usr/local/"
-      - "/usr/include/x86_64-linux-gnu/"
-      - "/usr/include/"
-      - "/usr/"
-      - "/include/x86_64-linux-gnu/"
-      - "/include/"
-      - "/usr/X11R6/include/x86_64-linux-gnu/"
-      - "/usr/X11R6/include/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/include/x86_64-linux-gnu/"
-      - "/usr/pkg/include/"
-      - "/usr/pkg/"
-      - "/opt/include/x86_64-linux-gnu/"
-      - "/opt/include/"
-      - "/opt/"
-      - "/usr/include/X11/"
-    searched_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/GLES2/gl2.h"
-      - "/usr/local/sbin/GLES2/gl2.h"
-      - "/usr/local/bin/GLES2/gl2.h"
-      - "/usr/sbin/GLES2/gl2.h"
-      - "/usr/bin/GLES2/gl2.h"
-      - "/sbin/GLES2/gl2.h"
-      - "/bin/GLES2/gl2.h"
-      - "/usr/games/GLES2/gl2.h"
-      - "/usr/local/games/GLES2/gl2.h"
-      - "/usr/lib/wsl/lib/GLES2/gl2.h"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/GLES2/gl2.h"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/GLES2/gl2.h"
-      - "/mnt/c/WINDOWS/system32/GLES2/gl2.h"
-      - "/mnt/c/WINDOWS/GLES2/gl2.h"
-      - "/mnt/c/WINDOWS/System32/Wbem/GLES2/gl2.h"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/GLES2/gl2.h"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/GLES2/gl2.h"
-      - "/mnt/c/Program Files/dotnet/GLES2/gl2.h"
-      - "/mnt/c/Program Files/Git/cmd/GLES2/gl2.h"
-      - "/mnt/c/Program Files/nodejs/GLES2/gl2.h"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/GLES2/gl2.h"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/GLES2/gl2.h"
-      - "/mnt/c/Program Files/Git LFS/GLES2/gl2.h"
-      - "/mnt/c/msys64/mingw64/bin/GLES2/gl2.h"
-      - "/mnt/c/msys64/ucrt64/bin/GLES2/gl2.h"
-      - "/mnt/c/Program Files/CMake/bin/GLES2/gl2.h"
-      - "/mnt/c/Program Files/WSL/GLES2/gl2.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/GLES2/gl2.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/GLES2/gl2.h"
-      - "/mnt/c/Users/vlad/.dotnet/tools/GLES2/gl2.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/GLES2/gl2.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/GLES2/gl2.h"
-      - "/snap/bin/GLES2/gl2.h"
-      - "/usr/local/include/x86_64-linux-gnu/GLES2/gl2.h"
-      - "/usr/local/include/GLES2/gl2.h"
-      - "/usr/local/GLES2/gl2.h"
-      - "/usr/include/x86_64-linux-gnu/GLES2/gl2.h"
-    found: "/usr/include/"
-    search_context:
-      ENV{PATH}:
-        - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
-        - "/usr/local/sbin"
-        - "/usr/local/bin"
-        - "/usr/sbin"
-        - "/usr/bin"
-        - "/sbin"
-        - "/bin"
-        - "/usr/games"
-        - "/usr/local/games"
-        - "/usr/lib/wsl/lib"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path"
-        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath"
-        - "/mnt/c/WINDOWS/system32"
-        - "/mnt/c/WINDOWS"
-        - "/mnt/c/WINDOWS/System32/Wbem"
-        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-        - "/mnt/c/WINDOWS/System32/OpenSSH/"
-        - "/mnt/c/Program Files/dotnet/"
-        - "/mnt/c/Program Files/Git/cmd"
-        - "/mnt/c/Program Files/nodejs/"
-        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-        - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-        - "/mnt/c/Program Files/Git LFS"
-        - "/mnt/c/msys64/mingw64/bin"
-        - "/mnt/c/msys64/ucrt64/bin"
-        - "/mnt/c/Program Files/CMake/bin"
-        - "/mnt/c/Program Files/WSL/"
-        - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin"
-        - "/mnt/c/Users/vlad/.dotnet/tools"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim"
-        - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama"
-        - "/snap/bin"
-      CMAKE_INSTALL_PREFIX: "/usr/local"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/usr/local"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_INCLUDE_PATH:
-        - "/usr/include/X11"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake-4.2/Modules/FindOpenGL.cmake:417 (find_path)"
-      - "build/_deps/minifb-src/CMakeLists.txt:606 (find_package)"
-    mode: "path"
-    variable: "OPENGL_GLES3_INCLUDE_DIR"
-    description: "Path to a file."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "GLES3/gl3.h"
-    candidate_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
-      - "/usr/local/sbin/"
-      - "/usr/local/bin/"
-      - "/usr/sbin/"
-      - "/usr/bin/"
-      - "/sbin/"
-      - "/bin/"
-      - "/usr/games/"
-      - "/usr/local/games/"
-      - "/usr/lib/wsl/lib/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "/mnt/c/WINDOWS/system32/"
-      - "/mnt/c/WINDOWS/"
-      - "/mnt/c/WINDOWS/System32/Wbem/"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/"
-      - "/mnt/c/Program Files/dotnet/"
-      - "/mnt/c/Program Files/Git/cmd/"
-      - "/mnt/c/Program Files/nodejs/"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
-      - "/mnt/c/Program Files/Git LFS/"
-      - "/mnt/c/msys64/mingw64/bin/"
-      - "/mnt/c/msys64/ucrt64/bin/"
-      - "/mnt/c/Program Files/CMake/bin/"
-      - "/mnt/c/Program Files/WSL/"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "/mnt/c/Users/vlad/.dotnet/tools/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
-      - "/snap/bin/"
-      - "/usr/local/include/x86_64-linux-gnu/"
-      - "/usr/local/include/"
-      - "/usr/local/"
-      - "/usr/include/x86_64-linux-gnu/"
-      - "/usr/include/"
-      - "/usr/"
-      - "/include/x86_64-linux-gnu/"
-      - "/include/"
-      - "/usr/X11R6/include/x86_64-linux-gnu/"
-      - "/usr/X11R6/include/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/include/x86_64-linux-gnu/"
-      - "/usr/pkg/include/"
-      - "/usr/pkg/"
-      - "/opt/include/x86_64-linux-gnu/"
-      - "/opt/include/"
-      - "/opt/"
-      - "/usr/include/X11/"
-    searched_directories:
-      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/GLES3/gl3.h"
-      - "/usr/local/sbin/GLES3/gl3.h"
-      - "/usr/local/bin/GLES3/gl3.h"
-      - "/usr/sbin/GLES3/gl3.h"
-      - "/usr/bin/GLES3/gl3.h"
-      - "/sbin/GLES3/gl3.h"
-      - "/bin/GLES3/gl3.h"
-      - "/usr/games/GLES3/gl3.h"
-      - "/usr/local/games/GLES3/gl3.h"
-      - "/usr/lib/wsl/lib/GLES3/gl3.h"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/GLES3/gl3.h"
-      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/GLES3/gl3.h"
-      - "/mnt/c/WINDOWS/system32/GLES3/gl3.h"
-      - "/mnt/c/WINDOWS/GLES3/gl3.h"
-      - "/mnt/c/WINDOWS/System32/Wbem/GLES3/gl3.h"
-      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/GLES3/gl3.h"
-      - "/mnt/c/WINDOWS/System32/OpenSSH/GLES3/gl3.h"
-      - "/mnt/c/Program Files/dotnet/GLES3/gl3.h"
-      - "/mnt/c/Program Files/Git/cmd/GLES3/gl3.h"
-      - "/mnt/c/Program Files/nodejs/GLES3/gl3.h"
-      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/GLES3/gl3.h"
-      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/GLES3/gl3.h"
-      - "/mnt/c/Program Files/Git LFS/GLES3/gl3.h"
-      - "/mnt/c/msys64/mingw64/bin/GLES3/gl3.h"
-      - "/mnt/c/msys64/ucrt64/bin/GLES3/gl3.h"
-      - "/mnt/c/Program Files/CMake/bin/GLES3/gl3.h"
-      - "/mnt/c/Program Files/WSL/GLES3/gl3.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/GLES3/gl3.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/GLES3/gl3.h"
-      - "/mnt/c/Users/vlad/.dotnet/tools/GLES3/gl3.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/GLES3/gl3.h"
-      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/GLES3/gl3.h"
-      - "/snap/bin/GLES3/gl3.h"
-      - "/usr/local/include/x86_64-linux-gnu/GLES3/gl3.h"
-      - "/usr/local/include/GLES3/gl3.h"
-      - "/usr/local/GLES3/gl3.h"
-      - "/usr/include/x86_64-linux-gnu/GLES3/gl3.h"
-    found: "/usr/include/"
     search_context:
       ENV{PATH}:
         - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
@@ -7496,6 +4906,237 @@ events:
       - "/usr/local/lib/"
       - "/usr/local/"
     found: "/usr/lib/x86_64-linux-gnu/libGLESv2.so"
+    search_context:
+      ENV{PATH}:
+        - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path"
+        - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Program Files/nodejs/"
+        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+        - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
+        - "/mnt/c/Program Files/Git LFS"
+        - "/mnt/c/msys64/mingw64/bin"
+        - "/mnt/c/msys64/ucrt64/bin"
+        - "/mnt/c/Program Files/CMake/bin"
+        - "/mnt/c/Program Files/WSL/"
+        - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/vlad/.dotnet/tools"
+        - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim"
+        - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama"
+        - "/snap/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/FindOpenGL.cmake:466 (find_library)"
+      - "build/_deps/minifb-src/CMakeLists.txt:606 (find_package)"
+    mode: "library"
+    variable: "OPENGL_glu_LIBRARY"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "GLU"
+      - "MesaGLU"
+    candidate_directories:
+      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Program Files/nodejs/"
+      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
+      - "/mnt/c/Program Files/Git LFS/"
+      - "/mnt/c/msys64/mingw64/bin/"
+      - "/mnt/c/msys64/ucrt64/bin/"
+      - "/mnt/c/Program Files/CMake/bin/"
+      - "/mnt/c/Program Files/WSL/"
+      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/vlad/.dotnet/tools/"
+      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
+      - "/snap/bin/"
+      - "/usr/local/lib/x86_64-linux-gnu/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+      - "/usr/lib/x86_64-linux-gnu/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/lib/x86_64-linux-gnu/"
+      - "/lib/"
+      - "/usr/X11R6/lib/x86_64-linux-gnu/"
+      - "/usr/X11R6/lib/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/lib/x86_64-linux-gnu/"
+      - "/usr/pkg/lib/"
+      - "/usr/pkg/"
+      - "/opt/lib/x86_64-linux-gnu/"
+      - "/opt/lib/"
+      - "/opt/"
+      - "/usr/lib/X11/"
+      - "/opt/graphics/OpenGL/lib/"
+      - "/usr/openwin/lib/"
+      - "/usr/shlib/"
+    searched_directories:
+      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Program Files/nodejs/"
+      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
+      - "/mnt/c/Program Files/Git LFS/"
+      - "/mnt/c/msys64/mingw64/bin/"
+      - "/mnt/c/msys64/ucrt64/bin/"
+      - "/mnt/c/Program Files/CMake/bin/"
+      - "/mnt/c/Program Files/WSL/"
+      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/vlad/.dotnet/tools/"
+      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
+      - "/snap/bin/"
+      - "/usr/local/lib/x86_64-linux-gnu/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+      - "/usr/lib/x86_64-linux-gnu/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/lib/x86_64-linux-gnu/"
+      - "/lib/"
+      - "/usr/X11R6/lib/x86_64-linux-gnu/"
+      - "/usr/X11R6/lib/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/lib/x86_64-linux-gnu/"
+      - "/usr/pkg/lib/"
+      - "/usr/pkg/"
+      - "/opt/lib/x86_64-linux-gnu/"
+      - "/opt/lib/"
+      - "/opt/"
+      - "/usr/lib/X11/"
+      - "/opt/graphics/OpenGL/lib/"
+      - "/usr/openwin/lib/"
+      - "/usr/shlib/"
+      - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Program Files/nodejs/"
+      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "/mnt/c/Program Files (x86)/QuickTime/QTSystem/"
+      - "/mnt/c/Program Files/Git LFS/"
+      - "/mnt/c/msys64/mingw64/bin/"
+      - "/mnt/c/msys64/ucrt64/bin/"
+      - "/mnt/c/Program Files/CMake/bin/"
+      - "/mnt/c/Program Files/WSL/"
+      - "/mnt/c/Users/vlad/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/vlad/.dotnet/tools/"
+      - "/mnt/c/Users/vlad/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
+      - "/mnt/c/Users/vlad/AppData/Local/Programs/Ollama/"
+      - "/snap/bin/"
+      - "/usr/local/lib/x86_64-linux-gnu/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+      - "/usr/lib/x86_64-linux-gnu/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/lib/x86_64-linux-gnu/"
+      - "/lib/"
+      - "/usr/X11R6/lib/x86_64-linux-gnu/"
+      - "/usr/X11R6/lib/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/lib/x86_64-linux-gnu/"
+      - "/usr/pkg/lib/"
+      - "/usr/pkg/"
+      - "/opt/lib/x86_64-linux-gnu/"
+      - "/opt/lib/"
+      - "/opt/"
+      - "/usr/lib/X11/"
+      - "/opt/graphics/OpenGL/lib/"
+      - "/usr/openwin/lib/"
+      - "/usr/shlib/"
+    found: false
     search_context:
       ENV{PATH}:
         - "/home/vlad/.vscode-server/bin/b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/bin/remote-cli"
@@ -32198,8 +29839,8 @@ events:
     checks:
       - "Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so"
     directories:
-      source: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-9VtYLn"
-      binary: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-9VtYLn"
+      source: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-0A8cZg"
+      binary: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-0A8cZg"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -32208,17 +29849,17 @@ events:
       variable: "X11_LIB_X11_SOLO"
       cached: true
       stdout: |
-        Change Dir: '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-9VtYLn'
+        Change Dir: '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-0A8cZg'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_48fae/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_48fae.dir/build.make CMakeFiles/cmTC_48fae.dir/build
-        gmake[1]: Entering directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-9VtYLn'
-        Building C object CMakeFiles/cmTC_48fae.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=XOpenDisplay -o CMakeFiles/cmTC_48fae.dir/CheckFunctionExists.c.o -c "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-9VtYLn/CheckFunctionExists.c"
-        Linking C executable cmTC_48fae
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_48fae.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=XOpenDisplay CMakeFiles/cmTC_48fae.dir/CheckFunctionExists.c.o -o cmTC_48fae  /usr/lib/x86_64-linux-gnu/libX11.so
-        gmake[1]: Leaving directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-9VtYLn'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e4766/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e4766.dir/build.make CMakeFiles/cmTC_e4766.dir/build
+        gmake[1]: Entering directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-0A8cZg'
+        Building C object CMakeFiles/cmTC_e4766.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=XOpenDisplay -o CMakeFiles/cmTC_e4766.dir/CheckFunctionExists.c.o -c /home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-0A8cZg/CheckFunctionExists.c
+        Linking C executable cmTC_e4766
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e4766.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=XOpenDisplay CMakeFiles/cmTC_e4766.dir/CheckFunctionExists.c.o -o cmTC_e4766  /usr/lib/x86_64-linux-gnu/libX11.so
+        gmake[1]: Leaving directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-0A8cZg'
         
       exitCode: 0
   -
@@ -32230,8 +29871,8 @@ events:
     checks:
       - "Looking for gethostbyname"
     directories:
-      source: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-5JKcPp"
-      binary: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-5JKcPp"
+      source: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-pUquw6"
+      binary: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-pUquw6"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -32240,17 +29881,17 @@ events:
       variable: "CMAKE_HAVE_GETHOSTBYNAME"
       cached: true
       stdout: |
-        Change Dir: '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-5JKcPp'
+        Change Dir: '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-pUquw6'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_45d42/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_45d42.dir/build.make CMakeFiles/cmTC_45d42.dir/build
-        gmake[1]: Entering directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-5JKcPp'
-        Building C object CMakeFiles/cmTC_45d42.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=gethostbyname -o CMakeFiles/cmTC_45d42.dir/CheckFunctionExists.c.o -c "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-5JKcPp/CheckFunctionExists.c"
-        Linking C executable cmTC_45d42
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_45d42.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=gethostbyname CMakeFiles/cmTC_45d42.dir/CheckFunctionExists.c.o -o cmTC_45d42
-        gmake[1]: Leaving directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-5JKcPp'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e8a1d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e8a1d.dir/build.make CMakeFiles/cmTC_e8a1d.dir/build
+        gmake[1]: Entering directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-pUquw6'
+        Building C object CMakeFiles/cmTC_e8a1d.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=gethostbyname -o CMakeFiles/cmTC_e8a1d.dir/CheckFunctionExists.c.o -c /home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-pUquw6/CheckFunctionExists.c
+        Linking C executable cmTC_e8a1d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e8a1d.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=gethostbyname CMakeFiles/cmTC_e8a1d.dir/CheckFunctionExists.c.o -o cmTC_e8a1d
+        gmake[1]: Leaving directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-pUquw6'
         
       exitCode: 0
   -
@@ -32262,8 +29903,8 @@ events:
     checks:
       - "Looking for connect"
     directories:
-      source: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-b4xHej"
-      binary: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-b4xHej"
+      source: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-hTBYJV"
+      binary: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-hTBYJV"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -32272,17 +29913,17 @@ events:
       variable: "CMAKE_HAVE_CONNECT"
       cached: true
       stdout: |
-        Change Dir: '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-b4xHej'
+        Change Dir: '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-hTBYJV'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0f9ce/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_0f9ce.dir/build.make CMakeFiles/cmTC_0f9ce.dir/build
-        gmake[1]: Entering directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-b4xHej'
-        Building C object CMakeFiles/cmTC_0f9ce.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=connect -o CMakeFiles/cmTC_0f9ce.dir/CheckFunctionExists.c.o -c "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-b4xHej/CheckFunctionExists.c"
-        Linking C executable cmTC_0f9ce
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0f9ce.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=connect CMakeFiles/cmTC_0f9ce.dir/CheckFunctionExists.c.o -o cmTC_0f9ce
-        gmake[1]: Leaving directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-b4xHej'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0b687/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0b687.dir/build.make CMakeFiles/cmTC_0b687.dir/build
+        gmake[1]: Entering directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-hTBYJV'
+        Building C object CMakeFiles/cmTC_0b687.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=connect -o CMakeFiles/cmTC_0b687.dir/CheckFunctionExists.c.o -c /home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-hTBYJV/CheckFunctionExists.c
+        Linking C executable cmTC_0b687
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0b687.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=connect CMakeFiles/cmTC_0b687.dir/CheckFunctionExists.c.o -o cmTC_0b687
+        gmake[1]: Leaving directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-hTBYJV'
         
       exitCode: 0
   -
@@ -32294,8 +29935,8 @@ events:
     checks:
       - "Looking for remove"
     directories:
-      source: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-czcEsP"
-      binary: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-czcEsP"
+      source: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-1f4UKe"
+      binary: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-1f4UKe"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -32304,17 +29945,17 @@ events:
       variable: "CMAKE_HAVE_REMOVE"
       cached: true
       stdout: |
-        Change Dir: '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-czcEsP'
+        Change Dir: '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-1f4UKe'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d06b8/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_d06b8.dir/build.make CMakeFiles/cmTC_d06b8.dir/build
-        gmake[1]: Entering directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-czcEsP'
-        Building C object CMakeFiles/cmTC_d06b8.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=remove -o CMakeFiles/cmTC_d06b8.dir/CheckFunctionExists.c.o -c "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-czcEsP/CheckFunctionExists.c"
-        Linking C executable cmTC_d06b8
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d06b8.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=remove CMakeFiles/cmTC_d06b8.dir/CheckFunctionExists.c.o -o cmTC_d06b8
-        gmake[1]: Leaving directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-czcEsP'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7f851/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7f851.dir/build.make CMakeFiles/cmTC_7f851.dir/build
+        gmake[1]: Entering directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-1f4UKe'
+        Building C object CMakeFiles/cmTC_7f851.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=remove -o CMakeFiles/cmTC_7f851.dir/CheckFunctionExists.c.o -c /home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-1f4UKe/CheckFunctionExists.c
+        Linking C executable cmTC_7f851
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7f851.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=remove CMakeFiles/cmTC_7f851.dir/CheckFunctionExists.c.o -o cmTC_7f851
+        gmake[1]: Leaving directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-1f4UKe'
         
       exitCode: 0
   -
@@ -32326,8 +29967,8 @@ events:
     checks:
       - "Looking for shmat"
     directories:
-      source: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-vw5Ezs"
-      binary: "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-vw5Ezs"
+      source: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-ycCZJi"
+      binary: "/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-ycCZJi"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -32336,17 +29977,17 @@ events:
       variable: "CMAKE_HAVE_SHMAT"
       cached: true
       stdout: |
-        Change Dir: '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-vw5Ezs'
+        Change Dir: '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-ycCZJi'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ffbd0/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_ffbd0.dir/build.make CMakeFiles/cmTC_ffbd0.dir/build
-        gmake[1]: Entering directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-vw5Ezs'
-        Building C object CMakeFiles/cmTC_ffbd0.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=shmat -o CMakeFiles/cmTC_ffbd0.dir/CheckFunctionExists.c.o -c "/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-vw5Ezs/CheckFunctionExists.c"
-        Linking C executable cmTC_ffbd0
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ffbd0.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=shmat CMakeFiles/cmTC_ffbd0.dir/CheckFunctionExists.c.o -o cmTC_ffbd0
-        gmake[1]: Leaving directory '/home/vlad/test cpp/build/CMakeFiles/CMakeScratch/TryCompile-vw5Ezs'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5aaf9/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5aaf9.dir/build.make CMakeFiles/cmTC_5aaf9.dir/build
+        gmake[1]: Entering directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-ycCZJi'
+        Building C object CMakeFiles/cmTC_5aaf9.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=shmat -o CMakeFiles/cmTC_5aaf9.dir/CheckFunctionExists.c.o -c /home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-ycCZJi/CheckFunctionExists.c
+        Linking C executable cmTC_5aaf9
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5aaf9.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=shmat CMakeFiles/cmTC_5aaf9.dir/CheckFunctionExists.c.o -o cmTC_5aaf9
+        gmake[1]: Leaving directory '/home/vlad/mesh-renderer/build/CMakeFiles/CMakeScratch/TryCompile-ycCZJi'
         
       exitCode: 0
   -

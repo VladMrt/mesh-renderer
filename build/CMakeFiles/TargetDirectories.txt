@@ -1,27 +1,27 @@
-/home/vlad/test cpp/build/CMakeFiles/renderer.dir
-/home/vlad/test cpp/build/CMakeFiles/edit_cache.dir
-/home/vlad/test cpp/build/CMakeFiles/rebuild_cache.dir
-/home/vlad/test cpp/build/CMakeFiles/list_install_components.dir
-/home/vlad/test cpp/build/CMakeFiles/install.dir
-/home/vlad/test cpp/build/CMakeFiles/install/local.dir
-/home/vlad/test cpp/build/CMakeFiles/install/strip.dir
-/home/vlad/test cpp/build/_deps/minifb-build/CMakeFiles/minifb.dir
-/home/vlad/test cpp/build/_deps/minifb-build/CMakeFiles/minifb_version_info.dir
-/home/vlad/test cpp/build/_deps/minifb-build/CMakeFiles/edit_cache.dir
-/home/vlad/test cpp/build/_deps/minifb-build/CMakeFiles/rebuild_cache.dir
-/home/vlad/test cpp/build/_deps/minifb-build/CMakeFiles/list_install_components.dir
-/home/vlad/test cpp/build/_deps/minifb-build/CMakeFiles/install.dir
-/home/vlad/test cpp/build/_deps/minifb-build/CMakeFiles/install/local.dir
-/home/vlad/test cpp/build/_deps/minifb-build/CMakeFiles/install/strip.dir
-/home/vlad/test cpp/build/_deps/minifb-build/tests/CMakeFiles/scaling_test.dir
-/home/vlad/test cpp/build/_deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir
-/home/vlad/test cpp/build/_deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir
-/home/vlad/test cpp/build/_deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir
-/home/vlad/test cpp/build/_deps/minifb-build/tests/CMakeFiles/window_events_test.dir
-/home/vlad/test cpp/build/_deps/minifb-build/tests/CMakeFiles/window_title_test.dir
-/home/vlad/test cpp/build/_deps/minifb-build/tests/CMakeFiles/edit_cache.dir
-/home/vlad/test cpp/build/_deps/minifb-build/tests/CMakeFiles/rebuild_cache.dir
-/home/vlad/test cpp/build/_deps/minifb-build/tests/CMakeFiles/list_install_components.dir
-/home/vlad/test cpp/build/_deps/minifb-build/tests/CMakeFiles/install.dir
-/home/vlad/test cpp/build/_deps/minifb-build/tests/CMakeFiles/install/local.dir
-/home/vlad/test cpp/build/_deps/minifb-build/tests/CMakeFiles/install/strip.dir
+/home/vlad/mesh-renderer/build/CMakeFiles/mesh-renderer.dir
+/home/vlad/mesh-renderer/build/CMakeFiles/edit_cache.dir
+/home/vlad/mesh-renderer/build/CMakeFiles/rebuild_cache.dir
+/home/vlad/mesh-renderer/build/CMakeFiles/list_install_components.dir
+/home/vlad/mesh-renderer/build/CMakeFiles/install.dir
+/home/vlad/mesh-renderer/build/CMakeFiles/install/local.dir
+/home/vlad/mesh-renderer/build/CMakeFiles/install/strip.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/CMakeFiles/minifb.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/CMakeFiles/minifb_version_info.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/CMakeFiles/edit_cache.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/CMakeFiles/rebuild_cache.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/CMakeFiles/list_install_components.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/CMakeFiles/install.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/CMakeFiles/install/local.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/CMakeFiles/install/strip.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/tests/CMakeFiles/scaling_test.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/tests/CMakeFiles/window_events_test.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/tests/CMakeFiles/window_title_test.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/tests/CMakeFiles/edit_cache.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/tests/CMakeFiles/rebuild_cache.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/tests/CMakeFiles/list_install_components.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/tests/CMakeFiles/install.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/tests/CMakeFiles/install/local.dir
+/home/vlad/mesh-renderer/build/_deps/minifb-build/tests/CMakeFiles/install/strip.dir

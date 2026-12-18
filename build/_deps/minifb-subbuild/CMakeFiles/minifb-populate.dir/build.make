@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/home/vlad/test cpp/build/_deps/minifb-subbuild"
+CMAKE_SOURCE_DIR = /home/vlad/mesh-renderer/build/_deps/minifb-subbuild
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/home/vlad/test cpp/build/_deps/minifb-subbuild"
+CMAKE_BINARY_DIR = /home/vlad/mesh-renderer/build/_deps/minifb-subbuild
 
 # Utility rule file for minifb-populate.
 
@@ -77,60 +77,60 @@ CMakeFiles/minifb-populate-complete: minifb-populate-prefix/src/minifb-populate-
 CMakeFiles/minifb-populate-complete: minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-build
 CMakeFiles/minifb-populate-complete: minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-install
 CMakeFiles/minifb-populate-complete: minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-test
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Completed 'minifb-populate'"
-	/usr/bin/cmake -E make_directory "/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles"
-	/usr/bin/cmake -E touch "/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles/minifb-populate-complete"
-	/usr/bin/cmake -E touch "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-done"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Completed 'minifb-populate'"
+	/usr/bin/cmake -E make_directory /home/vlad/mesh-renderer/build/_deps/minifb-subbuild/CMakeFiles
+	/usr/bin/cmake -E touch /home/vlad/mesh-renderer/build/_deps/minifb-subbuild/CMakeFiles/minifb-populate-complete
+	/usr/bin/cmake -E touch /home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-done
 
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-update:
 .PHONY : minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-update
 
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-build: minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-configure
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "No build step for 'minifb-populate'"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cmake -E echo_append
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cmake -E touch "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-build"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "No build step for 'minifb-populate'"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cmake -E echo_append
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cmake -E touch /home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-build
 
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-configure: minifb-populate-prefix/tmp/minifb-populate-cfgcmd.txt
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-configure: minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-patch
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "No configure step for 'minifb-populate'"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cmake -E echo_append
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cmake -E touch "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-configure"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "No configure step for 'minifb-populate'"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cmake -E echo_append
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cmake -E touch /home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-configure
 
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-download: minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-gitinfo.txt
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-download: minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-mkdir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_4) "Performing download step (git clone) for 'minifb-populate'"
-	cd "/home/vlad/test cpp/build/_deps" && /usr/bin/cmake -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/tmp/minifb-populate-gitclone.cmake"
-	cd "/home/vlad/test cpp/build/_deps" && /usr/bin/cmake -E touch "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-download"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Performing download step (git clone) for 'minifb-populate'"
+	cd /home/vlad/mesh-renderer/build/_deps && /usr/bin/cmake -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P /home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/tmp/minifb-populate-gitclone.cmake
+	cd /home/vlad/mesh-renderer/build/_deps && /usr/bin/cmake -E touch /home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-download
 
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-install: minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_5) "No install step for 'minifb-populate'"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cmake -E echo_append
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cmake -E touch "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-install"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "No install step for 'minifb-populate'"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cmake -E echo_append
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cmake -E touch /home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-install
 
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-mkdir:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_6) "Creating directories for 'minifb-populate'"
-	/usr/bin/cmake -Dcfgdir= -P "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/tmp/minifb-populate-mkdirs.cmake"
-	/usr/bin/cmake -E touch "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-mkdir"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Creating directories for 'minifb-populate'"
+	/usr/bin/cmake -Dcfgdir= -P /home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/tmp/minifb-populate-mkdirs.cmake
+	/usr/bin/cmake -E touch /home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-mkdir
 
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-patch: minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-patch-info.txt
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-patch: minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-update
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_7) "No patch step for 'minifb-populate'"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "No patch step for 'minifb-populate'"
 	/usr/bin/cmake -E echo_append
-	/usr/bin/cmake -E touch "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-patch"
+	/usr/bin/cmake -E touch /home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-patch
 
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-update:
 .PHONY : minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-update
 
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-test: minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-install
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_8) "No test step for 'minifb-populate'"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cmake -E echo_append
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cmake -E touch "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-test"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "No test step for 'minifb-populate'"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cmake -E echo_append
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cmake -E touch /home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-test
 
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-update: minifb-populate-prefix/tmp/minifb-populate-gitupdate.cmake
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-update: minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-update-info.txt
 minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-update: minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-download
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir="/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_9) "Performing update step for 'minifb-populate'"
-	cd "/home/vlad/test cpp/build/_deps/minifb-src" && /usr/bin/cmake -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/tmp/minifb-populate-gitupdate.cmake"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/vlad/mesh-renderer/build/_deps/minifb-subbuild/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Performing update step for 'minifb-populate'"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-src && /usr/bin/cmake -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P /home/vlad/mesh-renderer/build/_deps/minifb-subbuild/minifb-populate-prefix/tmp/minifb-populate-gitupdate.cmake
 
 CMakeFiles/minifb-populate.dir/codegen:
 .PHONY : CMakeFiles/minifb-populate.dir/codegen
@@ -157,6 +157,6 @@ CMakeFiles/minifb-populate.dir/clean:
 .PHONY : CMakeFiles/minifb-populate.dir/clean
 
 CMakeFiles/minifb-populate.dir/depend:
-	cd "/home/vlad/test cpp/build/_deps/minifb-subbuild" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/home/vlad/test cpp/build/_deps/minifb-subbuild" "/home/vlad/test cpp/build/_deps/minifb-subbuild" "/home/vlad/test cpp/build/_deps/minifb-subbuild" "/home/vlad/test cpp/build/_deps/minifb-subbuild" "/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles/minifb-populate.dir/DependInfo.cmake" "--color=$(COLOR)" minifb-populate
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-subbuild && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/vlad/mesh-renderer/build/_deps/minifb-subbuild /home/vlad/mesh-renderer/build/_deps/minifb-subbuild /home/vlad/mesh-renderer/build/_deps/minifb-subbuild /home/vlad/mesh-renderer/build/_deps/minifb-subbuild /home/vlad/mesh-renderer/build/_deps/minifb-subbuild/CMakeFiles/minifb-populate.dir/DependInfo.cmake "--color=$(COLOR)" minifb-populate
 .PHONY : CMakeFiles/minifb-populate.dir/depend
 

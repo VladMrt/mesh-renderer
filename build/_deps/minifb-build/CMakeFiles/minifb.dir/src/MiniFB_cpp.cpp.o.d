@@ -1,7 +1,7 @@
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o: \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_cpp.cpp \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_cpp.cpp \
  /usr/include/stdc-predef.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_cpp.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_cpp.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h \
  /usr/include/c++/15/functional \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
@@ -27,9 +27,9 @@ _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o: \
  /usr/include/c++/15/bits/exception.h /usr/include/c++/15/typeinfo \
  /usr/include/c++/15/bits/functexcept.h \
  /usr/include/c++/15/bits/exception_defines.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_types.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_enums.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_types.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_enums.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
  /usr/include/x86_64-linux-gnu/bits/types.h \
@@ -40,8 +40,8 @@ _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdbool.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_keylist.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_macros.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_keylist.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_macros.h \
  /usr/include/c++/15/vector /usr/include/c++/15/bits/requires_hosted.h \
  /usr/include/c++/15/bits/stl_algobase.h \
  /usr/include/c++/15/bits/cpp_type_traits.h \

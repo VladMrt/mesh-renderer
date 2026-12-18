@@ -1,8 +1,8 @@
 _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o: \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/x11/X11MiniFB_text_xim.c \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB_text_xim.c \
  /usr/include/stdc-predef.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/x11/X11MiniFB_text.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/WindowData.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/X11MiniFB_text.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/WindowData.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -21,12 +21,12 @@ _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o: \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdbool.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_types.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_enums.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_keylist.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_macros.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_stretch.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/x11/WindowData_X11.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_types.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_enums.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_keylist.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_macros.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/x11/WindowData_X11.h \
  /usr/include/X11/Xlib.h /usr/include/x86_64-linux-gnu/sys/types.h \
  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
@@ -36,10 +36,10 @@ _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o: \
  /usr/include/X11/keysymdef.h /usr/include/GL/gl.h \
  /usr/include/GL/glext.h /usr/include/KHR/khrplatform.h \
  /usr/include/GL/glxext.h /usr/include/inttypes.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_internal.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_cpu_x86.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_utf8.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_internal.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_cpu_x86.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_utf8.h \
  /usr/include/locale.h /usr/include/x86_64-linux-gnu/bits/locale.h \
  /usr/include/stdlib.h /usr/include/x86_64-linux-gnu/bits/floatn.h \
  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \

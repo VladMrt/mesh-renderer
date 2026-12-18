@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/home/vlad/test cpp"
+CMAKE_SOURCE_DIR = /home/vlad/mesh-renderer
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/home/vlad/test cpp/build"
+CMAKE_BINARY_DIR = /home/vlad/mesh-renderer/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd "/home/vlad/test cpp/build" && $(CMAKE_COMMAND) -E cmake_progress_start "/home/vlad/test cpp/build/CMakeFiles" "/home/vlad/test cpp/build/_deps/minifb-build/tests//CMakeFiles/progress.marks"
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/all
-	$(CMAKE_COMMAND) -E cmake_progress_start "/home/vlad/test cpp/build/CMakeFiles" 0
+	cd /home/vlad/mesh-renderer/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/vlad/mesh-renderer/build/CMakeFiles /home/vlad/mesh-renderer/build/_deps/minifb-build/tests//CMakeFiles/progress.marks
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/vlad/mesh-renderer/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/clean
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,22 +148,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/preinstall
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/preinstall
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd "/home/vlad/test cpp/build" && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /home/vlad/mesh-renderer/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/rule:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/rule
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/rule
 .PHONY : _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/rule
 
 # Convenience name for target.
@@ -172,12 +172,12 @@ scaling_test: _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/rule
 
 # fast build rule for target.
 scaling_test/fast:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/build
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/build
 .PHONY : scaling_test/fast
 
 # Convenience name for target.
 _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/rule:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/rule
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/rule
 .PHONY : _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/rule
 
 # Convenience name for target.
@@ -186,12 +186,12 @@ stretch_mode_test: _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/rul
 
 # fast build rule for target.
 stretch_mode_test/fast:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/build
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/build
 .PHONY : stretch_mode_test/fast
 
 # Convenience name for target.
 _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/rule:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/rule
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/rule
 .PHONY : _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/rule
 
 # Convenience name for target.
@@ -200,12 +200,12 @@ mouse_events_test: _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/rul
 
 # fast build rule for target.
 mouse_events_test/fast:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/build
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/build
 .PHONY : mouse_events_test/fast
 
 # Convenience name for target.
 _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/rule:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/rule
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/rule
 .PHONY : _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/rule
 
 # Convenience name for target.
@@ -214,12 +214,12 @@ keyboard_events_test: _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.d
 
 # fast build rule for target.
 keyboard_events_test/fast:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/build
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/build
 .PHONY : keyboard_events_test/fast
 
 # Convenience name for target.
 _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/rule:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/rule
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/rule
 .PHONY : _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/rule
 
 # Convenience name for target.
@@ -228,12 +228,12 @@ window_events_test: _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/r
 
 # fast build rule for target.
 window_events_test/fast:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/build
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/build
 .PHONY : window_events_test/fast
 
 # Convenience name for target.
 _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/rule:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/rule
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/rule
 .PHONY : _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/rule
 
 # Convenience name for target.
@@ -242,7 +242,7 @@ window_title_test: _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/rul
 
 # fast build rule for target.
 window_title_test/fast:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/build
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/build
 .PHONY : window_title_test/fast
 
 keyboard_events.o: keyboard_events.c.o
@@ -250,7 +250,7 @@ keyboard_events.o: keyboard_events.c.o
 
 # target to build an object file
 keyboard_events.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.o
 .PHONY : keyboard_events.c.o
 
 keyboard_events.i: keyboard_events.c.i
@@ -258,7 +258,7 @@ keyboard_events.i: keyboard_events.c.i
 
 # target to preprocess a source file
 keyboard_events.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.i
 .PHONY : keyboard_events.c.i
 
 keyboard_events.s: keyboard_events.c.s
@@ -266,7 +266,7 @@ keyboard_events.s: keyboard_events.c.s
 
 # target to generate assembly for a file
 keyboard_events.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.s
 .PHONY : keyboard_events.c.s
 
 mouse_events.o: mouse_events.c.o
@@ -274,7 +274,7 @@ mouse_events.o: mouse_events.c.o
 
 # target to build an object file
 mouse_events.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/mouse_events.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/mouse_events.c.o
 .PHONY : mouse_events.c.o
 
 mouse_events.i: mouse_events.c.i
@@ -282,7 +282,7 @@ mouse_events.i: mouse_events.c.i
 
 # target to preprocess a source file
 mouse_events.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/mouse_events.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/mouse_events.c.i
 .PHONY : mouse_events.c.i
 
 mouse_events.s: mouse_events.c.s
@@ -290,7 +290,7 @@ mouse_events.s: mouse_events.c.s
 
 # target to generate assembly for a file
 mouse_events.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/mouse_events.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/mouse_events.c.s
 .PHONY : mouse_events.c.s
 
 scaling.o: scaling.c.o
@@ -298,7 +298,7 @@ scaling.o: scaling.c.o
 
 # target to build an object file
 scaling.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/scaling.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/scaling.c.o
 .PHONY : scaling.c.o
 
 scaling.i: scaling.c.i
@@ -306,7 +306,7 @@ scaling.i: scaling.c.i
 
 # target to preprocess a source file
 scaling.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/scaling.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/scaling.c.i
 .PHONY : scaling.c.i
 
 scaling.s: scaling.c.s
@@ -314,7 +314,7 @@ scaling.s: scaling.c.s
 
 # target to generate assembly for a file
 scaling.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/scaling.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/scaling_test.dir/scaling.c.s
 .PHONY : scaling.c.s
 
 stretch_mode.o: stretch_mode.c.o
@@ -322,7 +322,7 @@ stretch_mode.o: stretch_mode.c.o
 
 # target to build an object file
 stretch_mode.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/stretch_mode.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/stretch_mode.c.o
 .PHONY : stretch_mode.c.o
 
 stretch_mode.i: stretch_mode.c.i
@@ -330,7 +330,7 @@ stretch_mode.i: stretch_mode.c.i
 
 # target to preprocess a source file
 stretch_mode.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/stretch_mode.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/stretch_mode.c.i
 .PHONY : stretch_mode.c.i
 
 stretch_mode.s: stretch_mode.c.s
@@ -338,7 +338,7 @@ stretch_mode.s: stretch_mode.c.s
 
 # target to generate assembly for a file
 stretch_mode.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/stretch_mode.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/stretch_mode.c.s
 .PHONY : stretch_mode.c.s
 
 window_events.o: window_events.c.o
@@ -346,7 +346,7 @@ window_events.o: window_events.c.o
 
 # target to build an object file
 window_events.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/window_events.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/window_events.c.o
 .PHONY : window_events.c.o
 
 window_events.i: window_events.c.i
@@ -354,7 +354,7 @@ window_events.i: window_events.c.i
 
 # target to preprocess a source file
 window_events.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/window_events.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/window_events.c.i
 .PHONY : window_events.c.i
 
 window_events.s: window_events.c.s
@@ -362,7 +362,7 @@ window_events.s: window_events.c.s
 
 # target to generate assembly for a file
 window_events.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/window_events.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_events_test.dir/window_events.c.s
 .PHONY : window_events.c.s
 
 window_title.o: window_title.c.o
@@ -370,7 +370,7 @@ window_title.o: window_title.c.o
 
 # target to build an object file
 window_title.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/window_title.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/window_title.c.o
 .PHONY : window_title.c.o
 
 window_title.i: window_title.c.i
@@ -378,7 +378,7 @@ window_title.i: window_title.c.i
 
 # target to preprocess a source file
 window_title.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/window_title.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/window_title.c.i
 .PHONY : window_title.c.i
 
 window_title.s: window_title.c.s
@@ -386,7 +386,7 @@ window_title.s: window_title.c.s
 
 # target to generate assembly for a file
 window_title.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/window_title.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/build.make _deps/minifb-build/tests/CMakeFiles/window_title_test.dir/window_title.c.s
 .PHONY : window_title.c.s
 
 # Help Target
@@ -436,6 +436,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd "/home/vlad/test cpp/build" && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /home/vlad/mesh-renderer/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

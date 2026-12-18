@@ -1,4 +1,4 @@
-# Install script for directory: /home/vlad/test cpp/build/_deps/minifb-src
+# Install script for directory: /home/vlad/mesh-renderer/build/_deps/minifb-src
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -44,17 +44,17 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("/home/vlad/test cpp/build/_deps/minifb-build/tests/cmake_install.cmake")
+  include("/home/vlad/mesh-renderer/build/_deps/minifb-build/tests/cmake_install.cmake")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "/home/vlad/test cpp/build/_deps/minifb-build/libminifb.a")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "/home/vlad/mesh-renderer/build/_deps/minifb-build/libminifb.a")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/include" TYPE DIRECTORY FILES
-    "/home/vlad/test cpp/build/_deps/minifb-src/include/"
-    "/home/vlad/test cpp/build/_deps/minifb-build/generated"
+    "/home/vlad/mesh-renderer/build/_deps/minifb-src/include/"
+    "/home/vlad/mesh-renderer/build/_deps/minifb-build/generated"
     FILES_MATCHING REGEX "/[^/]*\\.h$" REGEX "/[^/]*\\.hpp$")
 endif()
 
@@ -62,7 +62,7 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
   if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/cmake/minifb/minifb-targets.cmake")
     file(DIFFERENT _cmake_export_file_changed FILES
          "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/cmake/minifb/minifb-targets.cmake"
-         "/home/vlad/test cpp/build/_deps/minifb-build/CMakeFiles/Export/35f209a31e19d7059635a70a8dfb542f/minifb-targets.cmake")
+         "/home/vlad/mesh-renderer/build/_deps/minifb-build/CMakeFiles/Export/35f209a31e19d7059635a70a8dfb542f/minifb-targets.cmake")
     if(_cmake_export_file_changed)
       file(GLOB _cmake_old_config_files "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/cmake/minifb/minifb-targets-*.cmake")
       if(_cmake_old_config_files)
@@ -75,22 +75,22 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
     endif()
     unset(_cmake_export_file_changed)
   endif()
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/minifb" TYPE FILE FILES "/home/vlad/test cpp/build/_deps/minifb-build/CMakeFiles/Export/35f209a31e19d7059635a70a8dfb542f/minifb-targets.cmake")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/minifb" TYPE FILE FILES "/home/vlad/mesh-renderer/build/_deps/minifb-build/CMakeFiles/Export/35f209a31e19d7059635a70a8dfb542f/minifb-targets.cmake")
   if(CMAKE_INSTALL_CONFIG_NAME MATCHES "^()$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/minifb" TYPE FILE FILES "/home/vlad/test cpp/build/_deps/minifb-build/CMakeFiles/Export/35f209a31e19d7059635a70a8dfb542f/minifb-targets-noconfig.cmake")
+    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/minifb" TYPE FILE FILES "/home/vlad/mesh-renderer/build/_deps/minifb-build/CMakeFiles/Export/35f209a31e19d7059635a70a8dfb542f/minifb-targets-noconfig.cmake")
   endif()
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/cmake/minifb" TYPE FILE FILES
-    "/home/vlad/test cpp/build/_deps/minifb-build/minifb-config.cmake"
-    "/home/vlad/test cpp/build/_deps/minifb-build/minifb-config-version.cmake"
+    "/home/vlad/mesh-renderer/build/_deps/minifb-build/minifb-config.cmake"
+    "/home/vlad/mesh-renderer/build/_deps/minifb-build/minifb-config-version.cmake"
     )
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/home/vlad/test cpp/build/_deps/minifb-build/install_local_manifest.txt"
+  file(WRITE "/home/vlad/mesh-renderer/build/_deps/minifb-build/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

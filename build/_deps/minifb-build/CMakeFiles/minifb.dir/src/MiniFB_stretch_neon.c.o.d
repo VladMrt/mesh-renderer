@@ -1,7 +1,7 @@
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.o: \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_stretch_neon.c \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch_neon.c \
  /usr/include/stdc-predef.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_stretch_internal.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch_internal.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \

@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/home/vlad/test cpp"
+CMAKE_SOURCE_DIR = /home/vlad/mesh-renderer
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/home/vlad/test cpp/build"
+CMAKE_BINARY_DIR = /home/vlad/mesh-renderer/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,9 +132,9 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "/home/vlad/test cpp/build/CMakeFiles" "/home/vlad/test cpp/build//CMakeFiles/progress.marks"
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/vlad/mesh-renderer/build/CMakeFiles /home/vlad/mesh-renderer/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start "/home/vlad/test cpp/build/CMakeFiles" 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/vlad/mesh-renderer/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -162,17 +162,17 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named renderer
+# Target rules for targets named mesh-renderer
 
 # Build rule for target.
-renderer: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 renderer
-.PHONY : renderer
+mesh-renderer: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mesh-renderer
+.PHONY : mesh-renderer
 
 # fast build rule for target.
-renderer/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/renderer.dir/build.make CMakeFiles/renderer.dir/build
-.PHONY : renderer/fast
+mesh-renderer/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mesh-renderer.dir/build.make CMakeFiles/mesh-renderer.dir/build
+.PHONY : mesh-renderer/fast
 
 #=============================================================================
 # Target rules for targets named minifb
@@ -283,7 +283,7 @@ main.o: main.cpp.o
 
 # target to build an object file
 main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/renderer.dir/build.make CMakeFiles/renderer.dir/main.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mesh-renderer.dir/build.make CMakeFiles/mesh-renderer.dir/main.cpp.o
 .PHONY : main.cpp.o
 
 main.i: main.cpp.i
@@ -291,7 +291,7 @@ main.i: main.cpp.i
 
 # target to preprocess a source file
 main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/renderer.dir/build.make CMakeFiles/renderer.dir/main.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mesh-renderer.dir/build.make CMakeFiles/mesh-renderer.dir/main.cpp.i
 .PHONY : main.cpp.i
 
 main.s: main.cpp.s
@@ -299,7 +299,7 @@ main.s: main.cpp.s
 
 # target to generate assembly for a file
 main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/renderer.dir/build.make CMakeFiles/renderer.dir/main.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mesh-renderer.dir/build.make CMakeFiles/mesh-renderer.dir/main.cpp.s
 .PHONY : main.cpp.s
 
 # Help Target
@@ -315,10 +315,10 @@ help:
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
 	@echo "... keyboard_events_test"
+	@echo "... mesh-renderer"
 	@echo "... minifb"
 	@echo "... minifb_version_info"
 	@echo "... mouse_events_test"
-	@echo "... renderer"
 	@echo "... scaling_test"
 	@echo "... stretch_mode_test"
 	@echo "... window_events_test"

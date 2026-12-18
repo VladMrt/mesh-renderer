@@ -1,7 +1,7 @@
 _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o: \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_stretch.c \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch.c \
  /usr/include/stdc-predef.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_stretch.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdbool.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
@@ -20,15 +20,15 @@ _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o: \
  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_enums.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_keylist.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_macros.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_stretch_internal.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_internal.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/include/MiniFB_types.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/WindowData.h \
- /home/vlad/test\ cpp/build/_deps/minifb-src/src/MiniFB_cpu_x86.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_enums.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_keylist.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_macros.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_stretch_internal.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_internal.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/include/MiniFB_types.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/WindowData.h \
+ /home/vlad/mesh-renderer/build/_deps/minifb-src/src/MiniFB_cpu_x86.h \
  /usr/include/stdlib.h /usr/include/x86_64-linux-gnu/bits/floatn.h \
  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
  /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h \

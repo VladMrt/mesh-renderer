@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/vlad/test cpp/build/_deps/minifb-src/examples/version_info.c" "_deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.o" "gcc" "_deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.o.d"
+  "/home/vlad/mesh-renderer/build/_deps/minifb-src/examples/version_info.c" "_deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.o" "gcc" "_deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.o.d"
   "" "_deps/minifb-build/minifb_version_info" "gcc" "_deps/minifb-build/CMakeFiles/minifb_version_info.dir/link.d"
   )
 

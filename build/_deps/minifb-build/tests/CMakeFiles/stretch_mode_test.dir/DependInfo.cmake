@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/vlad/test cpp/build/_deps/minifb-src/tests/stretch_mode.c" "_deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/stretch_mode.c.o" "gcc" "_deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/stretch_mode.c.o.d"
+  "/home/vlad/mesh-renderer/build/_deps/minifb-src/tests/stretch_mode.c" "_deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/stretch_mode.c.o" "gcc" "_deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/stretch_mode.c.o.d"
   "" "_deps/minifb-build/tests/stretch_mode_test" "gcc" "_deps/minifb-build/tests/CMakeFiles/stretch_mode_test.dir/link.d"
   )
 

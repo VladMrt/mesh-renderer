@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/home/vlad/test cpp"
+CMAKE_SOURCE_DIR = /home/vlad/mesh-renderer
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/home/vlad/test cpp/build"
+CMAKE_BINARY_DIR = /home/vlad/mesh-renderer/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,14 +132,14 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	cd "/home/vlad/test cpp/build" && $(CMAKE_COMMAND) -E cmake_progress_start "/home/vlad/test cpp/build/CMakeFiles" "/home/vlad/test cpp/build/_deps/minifb-build//CMakeFiles/progress.marks"
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/all
-	$(CMAKE_COMMAND) -E cmake_progress_start "/home/vlad/test cpp/build/CMakeFiles" 0
+	cd /home/vlad/mesh-renderer/build && $(CMAKE_COMMAND) -E cmake_progress_start /home/vlad/mesh-renderer/build/CMakeFiles /home/vlad/mesh-renderer/build/_deps/minifb-build//CMakeFiles/progress.marks
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/vlad/mesh-renderer/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
 clean:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/clean
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/clean
 .PHONY : clean
 
 # The main clean target
@@ -148,22 +148,22 @@ clean/fast: clean
 
 # Prepare targets for installation.
 preinstall: all
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/preinstall
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/preinstall
 .PHONY : preinstall
 
 # Prepare targets for installation.
 preinstall/fast:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/preinstall
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/preinstall
 .PHONY : preinstall/fast
 
 # clear depends
 depend:
-	cd "/home/vlad/test cpp/build" && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
+	cd /home/vlad/mesh-renderer/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 1
 .PHONY : depend
 
 # Convenience name for target.
 _deps/minifb-build/CMakeFiles/minifb.dir/rule:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/CMakeFiles/minifb.dir/rule
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/CMakeFiles/minifb.dir/rule
 .PHONY : _deps/minifb-build/CMakeFiles/minifb.dir/rule
 
 # Convenience name for target.
@@ -172,12 +172,12 @@ minifb: _deps/minifb-build/CMakeFiles/minifb.dir/rule
 
 # fast build rule for target.
 minifb/fast:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/build
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/build
 .PHONY : minifb/fast
 
 # Convenience name for target.
 _deps/minifb-build/CMakeFiles/minifb_version_info.dir/rule:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/CMakeFiles/minifb_version_info.dir/rule
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/minifb-build/CMakeFiles/minifb_version_info.dir/rule
 .PHONY : _deps/minifb-build/CMakeFiles/minifb_version_info.dir/rule
 
 # Convenience name for target.
@@ -186,7 +186,7 @@ minifb_version_info: _deps/minifb-build/CMakeFiles/minifb_version_info.dir/rule
 
 # fast build rule for target.
 minifb_version_info/fast:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb_version_info.dir/build.make _deps/minifb-build/CMakeFiles/minifb_version_info.dir/build
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb_version_info.dir/build.make _deps/minifb-build/CMakeFiles/minifb_version_info.dir/build
 .PHONY : minifb_version_info/fast
 
 examples/version_info.o: examples/version_info.c.o
@@ -194,7 +194,7 @@ examples/version_info.o: examples/version_info.c.o
 
 # target to build an object file
 examples/version_info.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb_version_info.dir/build.make _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb_version_info.dir/build.make _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.o
 .PHONY : examples/version_info.c.o
 
 examples/version_info.i: examples/version_info.c.i
@@ -202,7 +202,7 @@ examples/version_info.i: examples/version_info.c.i
 
 # target to preprocess a source file
 examples/version_info.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb_version_info.dir/build.make _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb_version_info.dir/build.make _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.i
 .PHONY : examples/version_info.c.i
 
 examples/version_info.s: examples/version_info.c.s
@@ -210,7 +210,7 @@ examples/version_info.s: examples/version_info.c.s
 
 # target to generate assembly for a file
 examples/version_info.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb_version_info.dir/build.make _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb_version_info.dir/build.make _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.s
 .PHONY : examples/version_info.c.s
 
 src/MiniFB_common.o: src/MiniFB_common.c.o
@@ -218,7 +218,7 @@ src/MiniFB_common.o: src/MiniFB_common.c.o
 
 # target to build an object file
 src/MiniFB_common.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.o
 .PHONY : src/MiniFB_common.c.o
 
 src/MiniFB_common.i: src/MiniFB_common.c.i
@@ -226,7 +226,7 @@ src/MiniFB_common.i: src/MiniFB_common.c.i
 
 # target to preprocess a source file
 src/MiniFB_common.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.i
 .PHONY : src/MiniFB_common.c.i
 
 src/MiniFB_common.s: src/MiniFB_common.c.s
@@ -234,7 +234,7 @@ src/MiniFB_common.s: src/MiniFB_common.c.s
 
 # target to generate assembly for a file
 src/MiniFB_common.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_common.c.s
 .PHONY : src/MiniFB_common.c.s
 
 src/MiniFB_cpp.o: src/MiniFB_cpp.cpp.o
@@ -242,7 +242,7 @@ src/MiniFB_cpp.o: src/MiniFB_cpp.cpp.o
 
 # target to build an object file
 src/MiniFB_cpp.cpp.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.o
 .PHONY : src/MiniFB_cpp.cpp.o
 
 src/MiniFB_cpp.i: src/MiniFB_cpp.cpp.i
@@ -250,7 +250,7 @@ src/MiniFB_cpp.i: src/MiniFB_cpp.cpp.i
 
 # target to preprocess a source file
 src/MiniFB_cpp.cpp.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.i
 .PHONY : src/MiniFB_cpp.cpp.i
 
 src/MiniFB_cpp.s: src/MiniFB_cpp.cpp.s
@@ -258,7 +258,7 @@ src/MiniFB_cpp.s: src/MiniFB_cpp.cpp.s
 
 # target to generate assembly for a file
 src/MiniFB_cpp.cpp.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.s
 .PHONY : src/MiniFB_cpp.cpp.s
 
 src/MiniFB_cpu_x86.o: src/MiniFB_cpu_x86.c.o
@@ -266,7 +266,7 @@ src/MiniFB_cpu_x86.o: src/MiniFB_cpu_x86.c.o
 
 # target to build an object file
 src/MiniFB_cpu_x86.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.o
 .PHONY : src/MiniFB_cpu_x86.c.o
 
 src/MiniFB_cpu_x86.i: src/MiniFB_cpu_x86.c.i
@@ -274,7 +274,7 @@ src/MiniFB_cpu_x86.i: src/MiniFB_cpu_x86.c.i
 
 # target to preprocess a source file
 src/MiniFB_cpu_x86.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.i
 .PHONY : src/MiniFB_cpu_x86.c.i
 
 src/MiniFB_cpu_x86.s: src/MiniFB_cpu_x86.c.s
@@ -282,7 +282,7 @@ src/MiniFB_cpu_x86.s: src/MiniFB_cpu_x86.c.s
 
 # target to generate assembly for a file
 src/MiniFB_cpu_x86.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.s
 .PHONY : src/MiniFB_cpu_x86.c.s
 
 src/MiniFB_evdev_keys.o: src/MiniFB_evdev_keys.c.o
@@ -290,7 +290,7 @@ src/MiniFB_evdev_keys.o: src/MiniFB_evdev_keys.c.o
 
 # target to build an object file
 src/MiniFB_evdev_keys.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.o
 .PHONY : src/MiniFB_evdev_keys.c.o
 
 src/MiniFB_evdev_keys.i: src/MiniFB_evdev_keys.c.i
@@ -298,7 +298,7 @@ src/MiniFB_evdev_keys.i: src/MiniFB_evdev_keys.c.i
 
 # target to preprocess a source file
 src/MiniFB_evdev_keys.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.i
 .PHONY : src/MiniFB_evdev_keys.c.i
 
 src/MiniFB_evdev_keys.s: src/MiniFB_evdev_keys.c.s
@@ -306,7 +306,7 @@ src/MiniFB_evdev_keys.s: src/MiniFB_evdev_keys.c.s
 
 # target to generate assembly for a file
 src/MiniFB_evdev_keys.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_evdev_keys.c.s
 .PHONY : src/MiniFB_evdev_keys.c.s
 
 src/MiniFB_internal.o: src/MiniFB_internal.c.o
@@ -314,7 +314,7 @@ src/MiniFB_internal.o: src/MiniFB_internal.c.o
 
 # target to build an object file
 src/MiniFB_internal.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.o
 .PHONY : src/MiniFB_internal.c.o
 
 src/MiniFB_internal.i: src/MiniFB_internal.c.i
@@ -322,7 +322,7 @@ src/MiniFB_internal.i: src/MiniFB_internal.c.i
 
 # target to preprocess a source file
 src/MiniFB_internal.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.i
 .PHONY : src/MiniFB_internal.c.i
 
 src/MiniFB_internal.s: src/MiniFB_internal.c.s
@@ -330,7 +330,7 @@ src/MiniFB_internal.s: src/MiniFB_internal.c.s
 
 # target to generate assembly for a file
 src/MiniFB_internal.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_internal.c.s
 .PHONY : src/MiniFB_internal.c.s
 
 src/MiniFB_linux.o: src/MiniFB_linux.c.o
@@ -338,7 +338,7 @@ src/MiniFB_linux.o: src/MiniFB_linux.c.o
 
 # target to build an object file
 src/MiniFB_linux.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.o
 .PHONY : src/MiniFB_linux.c.o
 
 src/MiniFB_linux.i: src/MiniFB_linux.c.i
@@ -346,7 +346,7 @@ src/MiniFB_linux.i: src/MiniFB_linux.c.i
 
 # target to preprocess a source file
 src/MiniFB_linux.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.i
 .PHONY : src/MiniFB_linux.c.i
 
 src/MiniFB_linux.s: src/MiniFB_linux.c.s
@@ -354,7 +354,7 @@ src/MiniFB_linux.s: src/MiniFB_linux.c.s
 
 # target to generate assembly for a file
 src/MiniFB_linux.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_linux.c.s
 .PHONY : src/MiniFB_linux.c.s
 
 src/MiniFB_stretch.o: src/MiniFB_stretch.c.o
@@ -362,7 +362,7 @@ src/MiniFB_stretch.o: src/MiniFB_stretch.c.o
 
 # target to build an object file
 src/MiniFB_stretch.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.o
 .PHONY : src/MiniFB_stretch.c.o
 
 src/MiniFB_stretch.i: src/MiniFB_stretch.c.i
@@ -370,7 +370,7 @@ src/MiniFB_stretch.i: src/MiniFB_stretch.c.i
 
 # target to preprocess a source file
 src/MiniFB_stretch.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.i
 .PHONY : src/MiniFB_stretch.c.i
 
 src/MiniFB_stretch.s: src/MiniFB_stretch.c.s
@@ -378,7 +378,7 @@ src/MiniFB_stretch.s: src/MiniFB_stretch.c.s
 
 # target to generate assembly for a file
 src/MiniFB_stretch.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.s
 .PHONY : src/MiniFB_stretch.c.s
 
 src/MiniFB_stretch_avx2.o: src/MiniFB_stretch_avx2.c.o
@@ -386,7 +386,7 @@ src/MiniFB_stretch_avx2.o: src/MiniFB_stretch_avx2.c.o
 
 # target to build an object file
 src/MiniFB_stretch_avx2.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.o
 .PHONY : src/MiniFB_stretch_avx2.c.o
 
 src/MiniFB_stretch_avx2.i: src/MiniFB_stretch_avx2.c.i
@@ -394,7 +394,7 @@ src/MiniFB_stretch_avx2.i: src/MiniFB_stretch_avx2.c.i
 
 # target to preprocess a source file
 src/MiniFB_stretch_avx2.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.i
 .PHONY : src/MiniFB_stretch_avx2.c.i
 
 src/MiniFB_stretch_avx2.s: src/MiniFB_stretch_avx2.c.s
@@ -402,7 +402,7 @@ src/MiniFB_stretch_avx2.s: src/MiniFB_stretch_avx2.c.s
 
 # target to generate assembly for a file
 src/MiniFB_stretch_avx2.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.s
 .PHONY : src/MiniFB_stretch_avx2.c.s
 
 src/MiniFB_stretch_neon.o: src/MiniFB_stretch_neon.c.o
@@ -410,7 +410,7 @@ src/MiniFB_stretch_neon.o: src/MiniFB_stretch_neon.c.o
 
 # target to build an object file
 src/MiniFB_stretch_neon.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.o
 .PHONY : src/MiniFB_stretch_neon.c.o
 
 src/MiniFB_stretch_neon.i: src/MiniFB_stretch_neon.c.i
@@ -418,7 +418,7 @@ src/MiniFB_stretch_neon.i: src/MiniFB_stretch_neon.c.i
 
 # target to preprocess a source file
 src/MiniFB_stretch_neon.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.i
 .PHONY : src/MiniFB_stretch_neon.c.i
 
 src/MiniFB_stretch_neon.s: src/MiniFB_stretch_neon.c.s
@@ -426,7 +426,7 @@ src/MiniFB_stretch_neon.s: src/MiniFB_stretch_neon.c.s
 
 # target to generate assembly for a file
 src/MiniFB_stretch_neon.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.s
 .PHONY : src/MiniFB_stretch_neon.c.s
 
 src/MiniFB_stretch_sse2.o: src/MiniFB_stretch_sse2.c.o
@@ -434,7 +434,7 @@ src/MiniFB_stretch_sse2.o: src/MiniFB_stretch_sse2.c.o
 
 # target to build an object file
 src/MiniFB_stretch_sse2.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.o
 .PHONY : src/MiniFB_stretch_sse2.c.o
 
 src/MiniFB_stretch_sse2.i: src/MiniFB_stretch_sse2.c.i
@@ -442,7 +442,7 @@ src/MiniFB_stretch_sse2.i: src/MiniFB_stretch_sse2.c.i
 
 # target to preprocess a source file
 src/MiniFB_stretch_sse2.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.i
 .PHONY : src/MiniFB_stretch_sse2.c.i
 
 src/MiniFB_stretch_sse2.s: src/MiniFB_stretch_sse2.c.s
@@ -450,7 +450,7 @@ src/MiniFB_stretch_sse2.s: src/MiniFB_stretch_sse2.c.s
 
 # target to generate assembly for a file
 src/MiniFB_stretch_sse2.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.s
 .PHONY : src/MiniFB_stretch_sse2.c.s
 
 src/MiniFB_timer.o: src/MiniFB_timer.c.o
@@ -458,7 +458,7 @@ src/MiniFB_timer.o: src/MiniFB_timer.c.o
 
 # target to build an object file
 src/MiniFB_timer.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.o
 .PHONY : src/MiniFB_timer.c.o
 
 src/MiniFB_timer.i: src/MiniFB_timer.c.i
@@ -466,7 +466,7 @@ src/MiniFB_timer.i: src/MiniFB_timer.c.i
 
 # target to preprocess a source file
 src/MiniFB_timer.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.i
 .PHONY : src/MiniFB_timer.c.i
 
 src/MiniFB_timer.s: src/MiniFB_timer.c.s
@@ -474,7 +474,7 @@ src/MiniFB_timer.s: src/MiniFB_timer.c.s
 
 # target to generate assembly for a file
 src/MiniFB_timer.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_timer.c.s
 .PHONY : src/MiniFB_timer.c.s
 
 src/MiniFB_utf8.o: src/MiniFB_utf8.c.o
@@ -482,7 +482,7 @@ src/MiniFB_utf8.o: src/MiniFB_utf8.c.o
 
 # target to build an object file
 src/MiniFB_utf8.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.o
 .PHONY : src/MiniFB_utf8.c.o
 
 src/MiniFB_utf8.i: src/MiniFB_utf8.c.i
@@ -490,7 +490,7 @@ src/MiniFB_utf8.i: src/MiniFB_utf8.c.i
 
 # target to preprocess a source file
 src/MiniFB_utf8.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.i
 .PHONY : src/MiniFB_utf8.c.i
 
 src/MiniFB_utf8.s: src/MiniFB_utf8.c.s
@@ -498,7 +498,7 @@ src/MiniFB_utf8.s: src/MiniFB_utf8.c.s
 
 # target to generate assembly for a file
 src/MiniFB_utf8.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.s
 .PHONY : src/MiniFB_utf8.c.s
 
 src/gl/MiniFB_GL.o: src/gl/MiniFB_GL.c.o
@@ -506,7 +506,7 @@ src/gl/MiniFB_GL.o: src/gl/MiniFB_GL.c.o
 
 # target to build an object file
 src/gl/MiniFB_GL.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.o
 .PHONY : src/gl/MiniFB_GL.c.o
 
 src/gl/MiniFB_GL.i: src/gl/MiniFB_GL.c.i
@@ -514,7 +514,7 @@ src/gl/MiniFB_GL.i: src/gl/MiniFB_GL.c.i
 
 # target to preprocess a source file
 src/gl/MiniFB_GL.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.i
 .PHONY : src/gl/MiniFB_GL.c.i
 
 src/gl/MiniFB_GL.s: src/gl/MiniFB_GL.c.s
@@ -522,7 +522,7 @@ src/gl/MiniFB_GL.s: src/gl/MiniFB_GL.c.s
 
 # target to generate assembly for a file
 src/gl/MiniFB_GL.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.s
 .PHONY : src/gl/MiniFB_GL.c.s
 
 src/x11/X11MiniFB.o: src/x11/X11MiniFB.c.o
@@ -530,7 +530,7 @@ src/x11/X11MiniFB.o: src/x11/X11MiniFB.c.o
 
 # target to build an object file
 src/x11/X11MiniFB.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.o
 .PHONY : src/x11/X11MiniFB.c.o
 
 src/x11/X11MiniFB.i: src/x11/X11MiniFB.c.i
@@ -538,7 +538,7 @@ src/x11/X11MiniFB.i: src/x11/X11MiniFB.c.i
 
 # target to preprocess a source file
 src/x11/X11MiniFB.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.i
 .PHONY : src/x11/X11MiniFB.c.i
 
 src/x11/X11MiniFB.s: src/x11/X11MiniFB.c.s
@@ -546,7 +546,7 @@ src/x11/X11MiniFB.s: src/x11/X11MiniFB.c.s
 
 # target to generate assembly for a file
 src/x11/X11MiniFB.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB.c.s
 .PHONY : src/x11/X11MiniFB.c.s
 
 src/x11/X11MiniFB_scale_funcs.o: src/x11/X11MiniFB_scale_funcs.c.o
@@ -554,7 +554,7 @@ src/x11/X11MiniFB_scale_funcs.o: src/x11/X11MiniFB_scale_funcs.c.o
 
 # target to build an object file
 src/x11/X11MiniFB_scale_funcs.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.o
 .PHONY : src/x11/X11MiniFB_scale_funcs.c.o
 
 src/x11/X11MiniFB_scale_funcs.i: src/x11/X11MiniFB_scale_funcs.c.i
@@ -562,7 +562,7 @@ src/x11/X11MiniFB_scale_funcs.i: src/x11/X11MiniFB_scale_funcs.c.i
 
 # target to preprocess a source file
 src/x11/X11MiniFB_scale_funcs.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.i
 .PHONY : src/x11/X11MiniFB_scale_funcs.c.i
 
 src/x11/X11MiniFB_scale_funcs.s: src/x11/X11MiniFB_scale_funcs.c.s
@@ -570,7 +570,7 @@ src/x11/X11MiniFB_scale_funcs.s: src/x11/X11MiniFB_scale_funcs.c.s
 
 # target to generate assembly for a file
 src/x11/X11MiniFB_scale_funcs.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_scale_funcs.c.s
 .PHONY : src/x11/X11MiniFB_scale_funcs.c.s
 
 src/x11/X11MiniFB_text.o: src/x11/X11MiniFB_text.c.o
@@ -578,7 +578,7 @@ src/x11/X11MiniFB_text.o: src/x11/X11MiniFB_text.c.o
 
 # target to build an object file
 src/x11/X11MiniFB_text.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.o
 .PHONY : src/x11/X11MiniFB_text.c.o
 
 src/x11/X11MiniFB_text.i: src/x11/X11MiniFB_text.c.i
@@ -586,7 +586,7 @@ src/x11/X11MiniFB_text.i: src/x11/X11MiniFB_text.c.i
 
 # target to preprocess a source file
 src/x11/X11MiniFB_text.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.i
 .PHONY : src/x11/X11MiniFB_text.c.i
 
 src/x11/X11MiniFB_text.s: src/x11/X11MiniFB_text.c.s
@@ -594,7 +594,7 @@ src/x11/X11MiniFB_text.s: src/x11/X11MiniFB_text.c.s
 
 # target to generate assembly for a file
 src/x11/X11MiniFB_text.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text.c.s
 .PHONY : src/x11/X11MiniFB_text.c.s
 
 src/x11/X11MiniFB_text_xim.o: src/x11/X11MiniFB_text_xim.c.o
@@ -602,7 +602,7 @@ src/x11/X11MiniFB_text_xim.o: src/x11/X11MiniFB_text_xim.c.o
 
 # target to build an object file
 src/x11/X11MiniFB_text_xim.c.o:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.o
 .PHONY : src/x11/X11MiniFB_text_xim.c.o
 
 src/x11/X11MiniFB_text_xim.i: src/x11/X11MiniFB_text_xim.c.i
@@ -610,7 +610,7 @@ src/x11/X11MiniFB_text_xim.i: src/x11/X11MiniFB_text_xim.c.i
 
 # target to preprocess a source file
 src/x11/X11MiniFB_text_xim.c.i:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.i
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.i
 .PHONY : src/x11/X11MiniFB_text_xim.c.i
 
 src/x11/X11MiniFB_text_xim.s: src/x11/X11MiniFB_text_xim.c.s
@@ -618,7 +618,7 @@ src/x11/X11MiniFB_text_xim.s: src/x11/X11MiniFB_text_xim.c.s
 
 # target to generate assembly for a file
 src/x11/X11MiniFB_text_xim.c.s:
-	cd "/home/vlad/test cpp/build" && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.s
+	cd /home/vlad/mesh-renderer/build && $(MAKE) $(MAKESILENT) -f _deps/minifb-build/CMakeFiles/minifb.dir/build.make _deps/minifb-build/CMakeFiles/minifb.dir/src/x11/X11MiniFB_text_xim.c.s
 .PHONY : src/x11/X11MiniFB_text_xim.c.s
 
 # Help Target
@@ -700,6 +700,6 @@ help:
 # No rule that depends on this can have commands that come from listfiles
 # because they might be regenerated.
 cmake_check_build_system:
-	cd "/home/vlad/test cpp/build" && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
+	cd /home/vlad/mesh-renderer/build && $(CMAKE_COMMAND) -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR) --check-build-system CMakeFiles/Makefile.cmake 0
 .PHONY : cmake_check_build_system
 

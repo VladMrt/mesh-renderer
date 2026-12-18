@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/vlad/test cpp/build/_deps/minifb-src/tests/mouse_events.c" "_deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/mouse_events.c.o" "gcc" "_deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/mouse_events.c.o.d"
+  "/home/vlad/mesh-renderer/build/_deps/minifb-src/tests/mouse_events.c" "_deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/mouse_events.c.o" "gcc" "_deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/mouse_events.c.o.d"
   "" "_deps/minifb-build/tests/mouse_events_test" "gcc" "_deps/minifb-build/tests/CMakeFiles/mouse_events_test.dir/link.d"
   )
 

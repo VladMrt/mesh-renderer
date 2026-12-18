@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/home/vlad/test cpp"
+CMAKE_SOURCE_DIR = /home/vlad/mesh-renderer
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/home/vlad/test cpp/build"
+CMAKE_BINARY_DIR = /home/vlad/mesh-renderer/build
 
 # Include any dependencies generated for this target.
 include _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/depend.make
@@ -75,16 +75,16 @@ _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/codegen:
 _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.o: _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/flags.make
 _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.o: _deps/minifb-src/tests/keyboard_events.c
 _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.o: _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building C object _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build/tests" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.o -MF CMakeFiles/keyboard_events_test.dir/keyboard_events.c.o.d -o CMakeFiles/keyboard_events_test.dir/keyboard_events.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/tests/keyboard_events.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build/tests && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.o -MF CMakeFiles/keyboard_events_test.dir/keyboard_events.c.o.d -o CMakeFiles/keyboard_events_test.dir/keyboard_events.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/tests/keyboard_events.c
 
 _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/keyboard_events_test.dir/keyboard_events.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build/tests" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/home/vlad/test cpp/build/_deps/minifb-src/tests/keyboard_events.c" > CMakeFiles/keyboard_events_test.dir/keyboard_events.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build/tests && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/vlad/mesh-renderer/build/_deps/minifb-src/tests/keyboard_events.c > CMakeFiles/keyboard_events_test.dir/keyboard_events.c.i
 
 _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/keyboard_events.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/keyboard_events_test.dir/keyboard_events.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build/tests" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/home/vlad/test cpp/build/_deps/minifb-src/tests/keyboard_events.c" -o CMakeFiles/keyboard_events_test.dir/keyboard_events.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build/tests && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/vlad/mesh-renderer/build/_deps/minifb-src/tests/keyboard_events.c -o CMakeFiles/keyboard_events_test.dir/keyboard_events.c.s
 
 # Object files for target keyboard_events_test
 keyboard_events_test_OBJECTS = \
@@ -101,18 +101,18 @@ _deps/minifb-build/tests/keyboard_events_test: /usr/lib/x86_64-linux-gnu/libGLX.
 _deps/minifb-build/tests/keyboard_events_test: /usr/lib/x86_64-linux-gnu/libOpenGL.so
 _deps/minifb-build/tests/keyboard_events_test: /usr/lib/x86_64-linux-gnu/libX11.so
 _deps/minifb-build/tests/keyboard_events_test: _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable keyboard_events_test"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build/tests" && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/keyboard_events_test.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable keyboard_events_test"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build/tests && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/keyboard_events_test.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/build: _deps/minifb-build/tests/keyboard_events_test
 .PHONY : _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/build
 
 _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/clean:
-	cd "/home/vlad/test cpp/build/_deps/minifb-build/tests" && $(CMAKE_COMMAND) -P CMakeFiles/keyboard_events_test.dir/cmake_clean.cmake
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build/tests && $(CMAKE_COMMAND) -P CMakeFiles/keyboard_events_test.dir/cmake_clean.cmake
 .PHONY : _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/clean
 
 _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/depend:
-	cd "/home/vlad/test cpp/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/home/vlad/test cpp" "/home/vlad/test cpp/build/_deps/minifb-src/tests" "/home/vlad/test cpp/build" "/home/vlad/test cpp/build/_deps/minifb-build/tests" "/home/vlad/test cpp/build/_deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/DependInfo.cmake" "--color=$(COLOR)" keyboard_events_test
+	cd /home/vlad/mesh-renderer/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/vlad/mesh-renderer /home/vlad/mesh-renderer/build/_deps/minifb-src/tests /home/vlad/mesh-renderer/build /home/vlad/mesh-renderer/build/_deps/minifb-build/tests /home/vlad/mesh-renderer/build/_deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/DependInfo.cmake "--color=$(COLOR)" keyboard_events_test
 .PHONY : _deps/minifb-build/tests/CMakeFiles/keyboard_events_test.dir/depend
 

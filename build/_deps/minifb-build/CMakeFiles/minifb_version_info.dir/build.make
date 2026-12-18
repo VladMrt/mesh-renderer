@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/home/vlad/test cpp"
+CMAKE_SOURCE_DIR = /home/vlad/mesh-renderer
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/home/vlad/test cpp/build"
+CMAKE_BINARY_DIR = /home/vlad/mesh-renderer/build
 
 # Include any dependencies generated for this target.
 include _deps/minifb-build/CMakeFiles/minifb_version_info.dir/depend.make
@@ -75,16 +75,16 @@ _deps/minifb-build/CMakeFiles/minifb_version_info.dir/codegen:
 _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.o: _deps/minifb-build/CMakeFiles/minifb_version_info.dir/flags.make
 _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.o: _deps/minifb-src/examples/version_info.c
 _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.o: _deps/minifb-build/CMakeFiles/minifb_version_info.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building C object _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.o"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.o -MF CMakeFiles/minifb_version_info.dir/examples/version_info.c.o.d -o CMakeFiles/minifb_version_info.dir/examples/version_info.c.o -c "/home/vlad/test cpp/build/_deps/minifb-src/examples/version_info.c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.o"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.o -MF CMakeFiles/minifb_version_info.dir/examples/version_info.c.o.d -o CMakeFiles/minifb_version_info.dir/examples/version_info.c.o -c /home/vlad/mesh-renderer/build/_deps/minifb-src/examples/version_info.c
 
 _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/minifb_version_info.dir/examples/version_info.c.i"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E "/home/vlad/test cpp/build/_deps/minifb-src/examples/version_info.c" > CMakeFiles/minifb_version_info.dir/examples/version_info.c.i
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/vlad/mesh-renderer/build/_deps/minifb-src/examples/version_info.c > CMakeFiles/minifb_version_info.dir/examples/version_info.c.i
 
 _deps/minifb-build/CMakeFiles/minifb_version_info.dir/examples/version_info.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/minifb_version_info.dir/examples/version_info.c.s"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S "/home/vlad/test cpp/build/_deps/minifb-src/examples/version_info.c" -o CMakeFiles/minifb_version_info.dir/examples/version_info.c.s
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/vlad/mesh-renderer/build/_deps/minifb-src/examples/version_info.c -o CMakeFiles/minifb_version_info.dir/examples/version_info.c.s
 
 # Object files for target minifb_version_info
 minifb_version_info_OBJECTS = \
@@ -101,18 +101,18 @@ _deps/minifb-build/minifb_version_info: /usr/lib/x86_64-linux-gnu/libGLX.so
 _deps/minifb-build/minifb_version_info: /usr/lib/x86_64-linux-gnu/libOpenGL.so
 _deps/minifb-build/minifb_version_info: /usr/lib/x86_64-linux-gnu/libX11.so
 _deps/minifb-build/minifb_version_info: _deps/minifb-build/CMakeFiles/minifb_version_info.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir="/home/vlad/test cpp/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable minifb_version_info"
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/minifb_version_info.dir/link.txt --verbose=$(VERBOSE)
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/vlad/mesh-renderer/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable minifb_version_info"
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/minifb_version_info.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
 _deps/minifb-build/CMakeFiles/minifb_version_info.dir/build: _deps/minifb-build/minifb_version_info
 .PHONY : _deps/minifb-build/CMakeFiles/minifb_version_info.dir/build
 
 _deps/minifb-build/CMakeFiles/minifb_version_info.dir/clean:
-	cd "/home/vlad/test cpp/build/_deps/minifb-build" && $(CMAKE_COMMAND) -P CMakeFiles/minifb_version_info.dir/cmake_clean.cmake
+	cd /home/vlad/mesh-renderer/build/_deps/minifb-build && $(CMAKE_COMMAND) -P CMakeFiles/minifb_version_info.dir/cmake_clean.cmake
 .PHONY : _deps/minifb-build/CMakeFiles/minifb_version_info.dir/clean
 
 _deps/minifb-build/CMakeFiles/minifb_version_info.dir/depend:
-	cd "/home/vlad/test cpp/build" && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" "/home/vlad/test cpp" "/home/vlad/test cpp/build/_deps/minifb-src" "/home/vlad/test cpp/build" "/home/vlad/test cpp/build/_deps/minifb-build" "/home/vlad/test cpp/build/_deps/minifb-build/CMakeFiles/minifb_version_info.dir/DependInfo.cmake" "--color=$(COLOR)" minifb_version_info
+	cd /home/vlad/mesh-renderer/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/vlad/mesh-renderer /home/vlad/mesh-renderer/build/_deps/minifb-src /home/vlad/mesh-renderer/build /home/vlad/mesh-renderer/build/_deps/minifb-build /home/vlad/mesh-renderer/build/_deps/minifb-build/CMakeFiles/minifb_version_info.dir/DependInfo.cmake "--color=$(COLOR)" minifb_version_info
 .PHONY : _deps/minifb-build/CMakeFiles/minifb_version_info.dir/depend
 

@@ -5,13 +5,13 @@
 # compile CXX with /usr/bin/c++
 C_DEFINES = -DMINIFB_STRETCH_AVX2 -DMINIFB_USE_X86_64_V2 -DMINIFB_X11_USE_XIM -DUSE_OPENGL_API
 
-C_INCLUDES = -I"/home/vlad/test cpp/build/_deps/minifb-src/include" -I"/home/vlad/test cpp/build/_deps/minifb-build/generated" -I"/home/vlad/test cpp/build/_deps/minifb-src/src"
+C_INCLUDES = -I/home/vlad/mesh-renderer/build/_deps/minifb-src/include -I/home/vlad/mesh-renderer/build/_deps/minifb-build/generated -I/home/vlad/mesh-renderer/build/_deps/minifb-src/src
 
 C_FLAGS = -std=c11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O2
 
 CXX_DEFINES = -DMINIFB_STRETCH_AVX2 -DMINIFB_USE_X86_64_V2 -DMINIFB_X11_USE_XIM -DUSE_OPENGL_API
 
-CXX_INCLUDES = -I"/home/vlad/test cpp/build/_deps/minifb-src/include" -I"/home/vlad/test cpp/build/_deps/minifb-build/generated" -I"/home/vlad/test cpp/build/_deps/minifb-src/src"
+CXX_INCLUDES = -I/home/vlad/mesh-renderer/build/_deps/minifb-src/include -I/home/vlad/mesh-renderer/build/_deps/minifb-build/generated -I/home/vlad/mesh-renderer/build/_deps/minifb-src/src
 
 CXX_FLAGS = -std=c++11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O2
 
