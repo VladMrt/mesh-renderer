@@ -1,9 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/home/vlad/mesh-renderer/build/cmake_install.cmake",
-		"/home/vlad/mesh-renderer/build/_deps/minifb-build/cmake_install.cmake",
-		"/home/vlad/mesh-renderer/build/_deps/minifb-build/tests/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
