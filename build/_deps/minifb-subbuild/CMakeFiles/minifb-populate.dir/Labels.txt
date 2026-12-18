@@ -1,0 +1,14 @@
+# Target labels
+ minifb-populate
+# Source files and their labels
+/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles/minifb-populate
+/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles/minifb-populate.rule
+/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles/minifb-populate-complete.rule
+/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-build.rule
+/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-configure.rule
+/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-download.rule
+/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-install.rule
+/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-mkdir.rule
+/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-patch.rule
+/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-test.rule
+/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-update.rule

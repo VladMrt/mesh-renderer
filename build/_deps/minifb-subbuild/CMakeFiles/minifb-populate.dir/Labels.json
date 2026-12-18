@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles/minifb-populate"
+		},
+		{
+			"file" : "/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles/minifb-populate.rule"
+		},
+		{
+			"file" : "/home/vlad/test cpp/build/_deps/minifb-subbuild/CMakeFiles/minifb-populate-complete.rule"
+		},
+		{
+			"file" : "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-build.rule"
+		},
+		{
+			"file" : "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-configure.rule"
+		},
+		{
+			"file" : "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-download.rule"
+		},
+		{
+			"file" : "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-install.rule"
+		},
+		{
+			"file" : "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-mkdir.rule"
+		},
+		{
+			"file" : "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-patch.rule"
+		},
+		{
+			"file" : "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-test.rule"
+		},
+		{
+			"file" : "/home/vlad/test cpp/build/_deps/minifb-subbuild/minifb-populate-prefix/src/minifb-populate-stamp/minifb-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"minifb-populate"
+		],
+		"name" : "minifb-populate"
+	}
+}
